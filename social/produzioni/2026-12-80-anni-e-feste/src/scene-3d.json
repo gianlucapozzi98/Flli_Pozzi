@@ -1,0 +1,545 @@
+{
+ "p1-reggia-01": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.26
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5234.5,
+    "y": 1118,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5200,
+    "y": 1118,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 1028,
+   "y1": 1208
+  }
+ },
+ "p1-reggia-02": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.26
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5234.5,
+    "y": 1118,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5200,
+    "y": 1118,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 1080,
+   "x1": 2160,
+   "y0": 1028,
+   "y1": 1208
+  }
+ },
+ "p1-reggia-03": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.26
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5234.5,
+    "y": 1118,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5200,
+    "y": 1118,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 2160,
+   "x1": 3240,
+   "y0": 1028,
+   "y1": 1208
+  }
+ },
+ "p1-reggia-04": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.26
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5234.5,
+    "y": 1118,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5200,
+    "y": 1118,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 3240,
+   "x1": 4320,
+   "y0": 1028,
+   "y1": 1208
+  }
+ },
+ "p1-reggia-05": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.26
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5234.5,
+    "y": 1118,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5200,
+    "y": 1118,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 4320,
+   "x1": 5400,
+   "y0": 1028,
+   "y1": 1208
+  }
+ },
+ "p4-reggia-01": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p4-reggia-02": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 1080,
+   "x1": 2160,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p4-reggia-03": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 2160,
+   "x1": 3240,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p4-reggia-04": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 3240,
+   "x1": 4320,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p4-reggia-05": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 4320,
+   "x1": 5400,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p4-reggia-06": {
+  "W": 6480,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": 84,
+    "x1": 6138.64,
+    "y": 1046,
+    "w": 56,
+    "tinta": "rossa",
+    "stampa": "FRATELLI POZZI \u00b7 DAL 1947 \u00b7",
+    "passo": 380,
+    "stampaX0": 0
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 6100,
+    "y": 1046,
+    "w": 56,
+    "len": 128.79999999999998,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 70
+   }
+  ],
+  "riquadro": {
+   "x0": 5400,
+   "x1": 6480,
+   "y0": 946,
+   "y1": 1146
+  }
+ },
+ "p3-sigillo-80": {
+  "W": 1080,
+  "H": 1350,
+  "camera": {
+   "tilt": 10
+  },
+  "luce": {
+   "ombra": 0.3,
+   "morbidezza": 20
+  },
+  "risoluzioneSigillo": 2048,
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 512,
+   "y1": 972
+  },
+  "regge": [
+   {
+    "x0": -60,
+    "x1": 1140,
+    "y": 742,
+    "w": 210,
+    "tinta": "verde"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 540,
+    "y": 742,
+    "w": 210,
+    "len": 482.99999999999994,
+    "tinta": "verde",
+    "marchio": true,
+    "capo": "destra",
+    "capoLen": 130
+   }
+  ]
+ },
+ "p2-pacco": {
+  "W": 1080,
+  "H": 1350,
+  "camera": {
+   "tilt": 24,
+   "fov": 26
+  },
+  "ruotaAmbiente": -1,
+  "pianoZ": -200.5,
+  "luce": {
+   "ombra": 0.6,
+   "dir": [
+    -0.55,
+    -0.3,
+    1
+   ],
+   "morbidezza": 30,
+   "intensita": 2.0
+  },
+  "ambiente": 0.42,
+  "pacco": {
+   "x": 540,
+   "y": 840,
+   "lato": 600,
+   "altezza": 200,
+   "angolo": -6,
+   "reggia": {
+    "w": 48
+   }
+  },
+  "regge": [
+   {
+    "x0": 239.5,
+    "x1": 840.5,
+    "y": 840,
+    "w": 48,
+    "tinta": "rossa",
+    "angolo": -6,
+    "z": 1.6312000000000002
+   },
+   {
+    "x0": 239.5,
+    "x1": 840.5,
+    "y": 840,
+    "w": 48,
+    "tinta": "rossa",
+    "angolo": 84,
+    "z": 5.47672
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 372.9203215781301,
+    "y": 857.5607818289658,
+    "w": 48,
+    "len": 110.39999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 46,
+    "angolo": -6,
+    "z": 1.6312000000000002,
+    "seed": 3
+   },
+   {
+    "x": 558.6060664616423,
+    "y": 1017.0248973755527,
+    "w": 48,
+    "len": 110.39999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "sinistra",
+    "capoLen": 46,
+    "angolo": 84,
+    "z": 5.47672,
+    "seed": 9
+   }
+  ]
+ }
+}

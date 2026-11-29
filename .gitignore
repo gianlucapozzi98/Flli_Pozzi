@@ -52,3 +52,8 @@ nextjs-site/next-env.d.ts
 # Next.js build artifacts
 nextjs-site/next
 nextjs-site/nextjs-site@0.1.0
+
+# Social: sorgenti HTML delle grafiche e dello studio 3D (da conservare)
+!social/**/*.html
+# Archivi ZIP delle produzioni: si inviano al cliente, non si versionano (duplicano i PNG)
+social/produzioni/*/*.zip

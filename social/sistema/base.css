@@ -1,0 +1,65 @@
+/* Sistema grafico social Fratelli Pozzi — token e basi comuni a tutti i post.
+   Font: Barlow Condensed (titoli), Barlow (testi), IBM Plex Mono (dati tecnici): gli stessi del sito. */
+
+@font-face { font-family: 'BC'; font-weight: 500; src: url('../assets/fonts/barlow-condensed-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'BC'; font-weight: 600; src: url('../assets/fonts/barlow-condensed-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'BC'; font-weight: 700; src: url('../assets/fonts/barlow-condensed-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'BC'; font-weight: 800; src: url('../assets/fonts/barlow-condensed-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'B'; font-weight: 400; src: url('../assets/fonts/barlow-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'B'; font-weight: 500; src: url('../assets/fonts/barlow-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'B'; font-weight: 600; src: url('../assets/fonts/barlow-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'M'; font-weight: 400; src: url('../assets/fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'M'; font-weight: 500; src: url('../assets/fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2'); }
+
+:root {
+  --red: #E30613;
+  --red-dark: #B8050F;
+  --graphite: #22262B;
+  --graphite-2: #2E333A;
+  --ink: #1B1E22;
+  --mute: #596169;
+  --steel: #EDEFF2;
+  --steel-2: #E1E5E9;
+  --line: #C2C8CF;
+  --white: #FFFFFF;
+  --m: 84px; /* margine di sicurezza su ogni lato della slide */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body {
+  font-family: 'B', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  font-kerning: normal;
+}
+
+/* Tavola complessiva: N slide da 1080 × 1350 affiancate */
+.board { position: relative; height: 1350px; overflow: hidden; }
+.slide { position: absolute; top: 0; width: 1080px; height: 1350px; }
+.abs { position: absolute; }
+
+/* Fondi */
+.bg-graphite {
+  background-color: var(--graphite);
+  background-image:
+    radial-gradient(120% 80% at 50% 38%, rgba(255,255,255,0.045), rgba(0,0,0,0) 60%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");
+}
+.bg-steel {
+  background-color: var(--steel);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300'><filter id='b'><feTurbulence type='fractalNoise' baseFrequency='0.0015 0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.13  0 0 0 0 0.15  0 0 0 0 0.17  0 0 0 0.09 0'/></filter><rect width='600' height='300' filter='url(%23b)'/></svg>"),
+    linear-gradient(180deg, #F2F4F6 0%, #E7EAEE 100%);
+}
+
+/* Tipografia */
+.display { font-family: 'BC'; font-weight: 800; line-height: 0.88; letter-spacing: -0.012em; text-transform: uppercase; }
+.title { font-family: 'BC'; font-weight: 700; line-height: 0.95; letter-spacing: -0.005em; }
+.body { font-family: 'B'; font-weight: 500; font-size: 34px; line-height: 1.32; }
+.mono { font-family: 'M'; font-weight: 500; font-size: 22px; letter-spacing: 0.02em; line-height: 1.4; }
+.red { color: var(--red); }
+.on-dark { color: #fff; }
+.on-light { color: var(--ink); }
+.muted-dark { color: rgba(255,255,255,0.68); }
+.muted-light { color: var(--mute); }
