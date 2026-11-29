@@ -1,0 +1,319 @@
+{
+ "pa-tre-sigilli": {
+  "W": 1080,
+  "H": 1350,
+  "camera": {
+   "tilt": 10
+  },
+  "reggiaSatinata": true,
+  "luce": {
+   "ombra": 0.28
+  },
+  "risoluzioneSigillo": 2048,
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 440,
+   "y1": 1200
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 1120,
+    "y": 590,
+    "w": 96,
+    "tinta": "rossa"
+   },
+   {
+    "x0": -40,
+    "x1": 1120,
+    "y": 830,
+    "w": 96,
+    "tinta": "verde"
+   },
+   {
+    "x0": -40,
+    "x1": 1120,
+    "y": 1070,
+    "w": 96,
+    "tinta": "acciaio"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 330,
+    "y": 590,
+    "w": 96,
+    "len": 259.20000000000005,
+    "tinta": "rossa",
+    "testo": [
+     "1947"
+    ],
+    "capo": "destra",
+    "capoLen": 70,
+    "seed": 3
+   },
+   {
+    "x": 560,
+    "y": 830,
+    "w": 96,
+    "len": 259.20000000000005,
+    "tinta": "verde",
+    "testo": [
+     "ISO",
+     "9001"
+    ],
+    "capo": "sinistra",
+    "capoLen": 70,
+    "seed": 4
+   },
+   {
+    "x": 770,
+    "y": 1070,
+    "w": 96,
+    "len": 259.20000000000005,
+    "tinta": "acciaio",
+    "testo": [
+     "MADE IN",
+     "ITALY"
+    ],
+    "capo": "destra",
+    "capoLen": 70,
+    "seed": 5
+   }
+  ]
+ },
+ "pb-reggia-01": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5214.5,
+    "y": 1150,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5180,
+    "y": 1150,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 1060,
+   "y1": 1240
+  }
+ },
+ "pb-reggia-02": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5214.5,
+    "y": 1150,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5180,
+    "y": 1150,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 1080,
+   "x1": 2160,
+   "y0": 1060,
+   "y1": 1240
+  }
+ },
+ "pb-reggia-03": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5214.5,
+    "y": 1150,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5180,
+    "y": 1150,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 2160,
+   "x1": 3240,
+   "y0": 1060,
+   "y1": 1240
+  }
+ },
+ "pb-reggia-04": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5214.5,
+    "y": 1150,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5180,
+    "y": 1150,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 3240,
+   "x1": 4320,
+   "y0": 1060,
+   "y1": 1240
+  }
+ },
+ "pb-reggia-05": {
+  "W": 5400,
+  "H": 1350,
+  "camera": {
+   "tilt": 0
+  },
+  "luce": {
+   "ombra": 0.5
+  },
+  "regge": [
+   {
+    "x0": -40,
+    "x1": 5214.5,
+    "y": 1150,
+    "w": 50,
+    "tinta": "rossa"
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 5180,
+    "y": 1150,
+    "w": 50,
+    "len": 114.99999999999999,
+    "tinta": "rossa",
+    "marchio": false,
+    "capo": "destra",
+    "capoLen": 64
+   }
+  ],
+  "riquadro": {
+   "x0": 4320,
+   "x1": 5400,
+   "y0": 1060,
+   "y1": 1240
+  }
+ },
+ "pb-campione": {
+  "W": 1080,
+  "H": 1350,
+  "camera": {
+   "tilt": 10
+  },
+  "reggiaSatinata": true,
+  "luce": {
+   "ombra": 0.55,
+   "morbidezza": 18
+  },
+  "risoluzioneSigillo": 2048,
+  "riquadro": {
+   "x0": 0,
+   "x1": 1080,
+   "y0": 380,
+   "y1": 820
+  },
+  "regge": [
+   {
+    "x0": 40.0,
+    "x1": 1040.0,
+    "y": 600,
+    "w": 110,
+    "tinta": "blu",
+    "stampa": "IL VOSTRO MARCHIO \u00b7",
+    "passo": 560,
+    "angolo": -8
+   }
+  ],
+  "sigilli": [
+   {
+    "x": 787.5670171853926,
+    "y": 565.2067247599837,
+    "w": 110,
+    "len": 286.0,
+    "tinta": "blu",
+    "testo": [
+     "IL VOSTRO",
+     "MARCHIO"
+    ],
+    "capo": "destra",
+    "capoLen": 80,
+    "angolo": -8,
+    "seed": 12
+   }
+  ]
+ }
+}

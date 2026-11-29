@@ -9,10 +9,13 @@ const TINTE = {
   rossa: '#9E0C16', // reggia in PP rossa (colore a richiesta del cliente, come da catalogo)
   verde: '#1F5E57', // reggia in PET verde petrolio, come sul sito
   bianca: '#E9ECEE',
+  blu: '#1E3F8F', // esempio di colore personalizzato
+  acciaio: '#6E757D', // reggia in acciaio
 };
 
 export async function render(cfg) {
   await document.fonts.load('600 40px BC');
+  await document.fonts.load('800 40px BC');
   const { W, H } = cfg;
   const ss = cfg.ss || 2;
   // riquadro: porzione della tavola da esportare (per tagliare una scena unica slide per slide)
@@ -79,14 +82,20 @@ export async function render(cfg) {
     const t = w * 0.0763;
     const colore = TINTE[tinta] || tinta;
     const k = Math.min(2, 8000 / len);
-    const map = strapColorMap({ len, w, colore, stampa, passo, x0: stampaX0, k, inchiostro });
+    const map = strapColorMap({ len, w, colore, stampa, passo, x0: stampaX0, k, inchiostro, rigatura: tinta === 'acciaio' });
     const n = normal.clone();
     n.needsUpdate = true;
     n.repeat.set((2.6 * len) / w, 4.2); // goffratura fine, come la reggia vera vista da vicino
-    const top = new T.MeshPhysicalMaterial({
-      map, roughness: 0.46, metalness: 0, clearcoat: 0.25, clearcoatRoughness: 0.32,
-      normalMap: n, normalScale: new T.Vector2(0.22, 0.22), envMapIntensity: 0.45,
-    });
+    const acciaio = tinta === 'acciaio';
+    if (acciaio) n.repeat.set((14 * len) / w, 1); // acciaio: rigatura fine di laminazione, niente rombi
+    const top = acciaio
+      ? new T.MeshPhysicalMaterial({ map, roughness: 0.38, metalness: 0.85, normalMap: n, normalScale: new T.Vector2(0.06, 0.06), envMapIntensity: 0.9 })
+      : new T.MeshPhysicalMaterial({
+          map, roughness: 0.46, metalness: 0,
+          // reggiaSatinata: niente velo lucido quando la camera è inclinata (i sigilli prendono luce, la reggia resta piena)
+          clearcoat: cfg.reggiaSatinata ? 0 : 0.25, clearcoatRoughness: 0.32,
+          normalMap: n, normalScale: new T.Vector2(0.22, 0.22), envMapIntensity: cfg.reggiaSatinata ? 0.12 : 0.45,
+        });
     const side = new T.MeshPhysicalMaterial({ color: colore, roughness: 0.5, envMapIntensity: 0.4 });
     const g = new T.BoxGeometry(len, w, t);
     const m = new T.Mesh(g, [side, side, side, side, top, side]);
@@ -95,10 +104,10 @@ export async function render(cfg) {
     return { m, t };
   }
 
-  function sealMesh({ len, w, marchio = true, seed = 7 }) {
+  function sealMesh({ len, w, marchio = true, testo = null, seed = 7 }) {
     const t = w * 0.0763;
     const h = w * 1.14;
-    const tex = sealTextures({ ratio: len / h, W: cfg.risoluzioneSigillo || 1536, marchio, seed, colonne: Math.max(6, Math.round((12 * len) / h / 2.02)) });
+    const tex = sealTextures({ ratio: len / h, W: cfg.risoluzioneSigillo || 1536, marchio, testo, seed, colonne: Math.max(6, Math.round((12 * len) / h / 2.02)) });
     const mat = new T.MeshStandardMaterial({
       map: tex.map, normalMap: tex.normal, normalScale: new T.Vector2(0.9, 0.9), roughnessMap: tex.rm, metalnessMap: tex.rm,
       metalness: 1, roughness: 1, envMapIntensity: cfg.lucentezzaSigillo ?? 1.05, side: T.DoubleSide,

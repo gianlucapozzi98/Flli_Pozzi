@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Post A · Singolo · Chi siamo, in tre sigilli</title>
+<link rel="stylesheet" href="../../../sistema/base.css">
+<style>
+  .board { width: 1080px; }
+  .cap { position: absolute; font-family: 'BC'; font-weight: 700; font-size: 40px; line-height: 1; color: var(--ink); }
+  .mat { position: absolute; font-family: 'M'; font-weight: 500; font-size: 20px; color: var(--mute); }
+</style>
+</head><body>
+<div class="board bg-steel">
+  <div class="slide" style="left:0">
+    <div class="abs mono red" style="left:84px; top:96px; font-size:24px">Fratelli Pozzi · Caravaggio (BG)</div>
+    <div class="abs display on-light" style="left:78px; top:142px; font-size:170px">Chi siamo,<br><span class="red">in tre sigilli.</span></div>
+
+    <img class="abs" src="../render-3d/pa-tre-sigilli.png" style="left:0; top:440px; width:1080px; height:760px" alt="">
+
+    <div id="didascalie"></div>
+
+    <img class="abs" src="../../../assets/brand/logo-80-per-fondo-chiaro.png" style="left:84px; top:1200px; height:86px" alt="">
+    <div class="abs mono" style="right:84px; top:1240px; color:var(--ink)">fllipozzi.it</div>
+  </div>
+</div>
+<script>
+// posizioni lette dalla scena 3D (misure.json): didascalia sopra il sigillo, materiale sotto la reggia
+const A = { w: 96, len: 96 * 2.7, regge: [
+  { y: 590, sx: 330, cap: 'Fondata nel 1947', mat: 'Reggia in polipropilene' },
+  { y: 830, sx: 560, cap: 'Sistema qualità certificato', mat: 'Reggia in poliestere' },
+  { y: 1070, sx: 770, cap: 'Tendireggia prodotti a Caravaggio', mat: 'Reggia in acciaio' },
+] };
+const d = document.getElementById('didascalie');
+A.regge.forEach((r, i) => {
+  const left = r.sx - A.len / 2;
+  const capW = 560;
+  const capX = Math.min(left, 1080 - 84 - capW);
+  d.insertAdjacentHTML('beforeend', `<div class="cap" style="left:${i === 2 ? 'auto' : capX + 'px'}; ${i === 2 ? 'right:84px; text-align:right;' : ''} top:${r.y - 112}px; width:${capW}px">${r.cap}</div>`);
+  d.insertAdjacentHTML('beforeend', `<div class="mat" style="${i === 0 ? 'right:84px; text-align:right' : 'left:84px'}; top:${r.y + 64}px">${r.mat}</div>`);
+});
+</script>
+</body></html>

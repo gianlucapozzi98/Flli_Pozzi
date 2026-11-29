@@ -64,11 +64,24 @@ export function strapNormalMap() {
 
 /* Colore della reggia con l'eventuale stampa continua ("FRATELLI POZZI · DAL 1947 ·").
    x0 = posizione del pezzo nella tavola, così la stampa continua identica fra pezzi e slide. */
-export function strapColorMap({ len, w, colore, stampa, passo, x0 = 0, k = 2, inchiostro = 'rgba(255,255,255,0.9)' }) {
+export function strapColorMap({ len, w, colore, stampa, passo, x0 = 0, k = 2, inchiostro = 'rgba(255,255,255,0.9)', rigatura = false }) {
   const W = Math.round(len * k), H = Math.round(w * k);
   const [c, ctx] = canvas(W, H);
   ctx.fillStyle = colore;
   ctx.fillRect(0, 0, W, H);
+  if (rigatura) {
+    // acciaio laminato: righe sottili lungo la reggia, chiaro-scure, e bordi appena più lucidi
+    const rr = rng(23);
+    for (let y = 0; y < H; y += 1) {
+      const v = (rr() - 0.5) * 0.22;
+      ctx.fillStyle = v > 0 ? `rgba(255,255,255,${v})` : `rgba(0,0,0,${-v})`;
+      ctx.fillRect(0, y, W, 1);
+    }
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, 'rgba(255,255,255,0.18)'); g.addColorStop(0.12, 'rgba(255,255,255,0)');
+    g.addColorStop(0.88, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,255,255,0.14)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
   if (stampa) {
     const fs = w * 0.4 * k;
     ctx.font = `600 ${fs}px BC`;
@@ -132,8 +145,27 @@ export function laserMark(W, H) {
   return { x0: cx - U * 1.06, x1: cx + U * 1.06, draw };
 }
 
+/* Marcatura laser di testo (una o due righe, Barlow Condensed 800), centrata sul sigillo */
+export function textMark(W, H, righe) {
+  const [, mctx] = canvas(8, 8);
+  const fs = H * (righe.length > 1 ? 0.3 : 0.42);
+  mctx.font = `800 ${fs}px BC`;
+  const larg = Math.max(...righe.map((r) => mctx.measureText(r).width));
+  const cx = W / 2, cy = H / 2;
+  const draw = (c) => {
+    c.save();
+    c.font = `800 ${fs}px BC`;
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    const lh = fs * 0.98;
+    righe.forEach((r, i) => c.fillText(r, cx, cy + (i - (righe.length - 1) / 2) * lh + fs * 0.04));
+    c.restore();
+  };
+  return { x0: cx - larg / 2, x1: cx + larg / 2, draw };
+}
+
 /* Sigillo zincato bulinato: fiori di zincatura, grana, bollini punzonati e (facoltativa) marcatura laser */
-export function sealTextures({ ratio, W = 1024, marchio = true, seed = 7, colonne = 12 }) {
+export function sealTextures({ ratio, W = 1024, marchio = true, testo = null, seed = 7, colonne = 12 }) {
   const Hh = Math.round(W / ratio);
   const rand = rng(seed);
   const SW = 256, SH = Math.max(8, Math.round((SW * Hh) / W));
@@ -164,7 +196,8 @@ export function sealTextures({ ratio, W = 1024, marchio = true, seed = 7, colonn
   const dimpleR = Hh * 0.0253; // come sul sito (W 1024, rapporto 2,3 : 1,14)
   const rows = [0.19, 0.35, 0.5, 0.65, 0.81];
   const cols = colonne;
-  const mark = laserMark(W, Hh);
+  if (testo) marchio = true;
+  const mark = testo ? textMark(W, Hh, testo) : laserMark(W, Hh);
   const clear = Hh * 0.07;
   rows.forEach((v, ri) => {
     const off = ri % 2 ? 0.5 : 0;

@@ -15,6 +15,13 @@ social/
     _controllo/                             panoramiche dei caroselli per verificare i raccordi (non si pubblicano)
 ```
 
+## Produzioni
+
+| Cartella | Contenuti | Ordine nel feed |
+|---|---|---|
+| `produzioni/2026-12-settimana-azienda` | A · singolo "Chi siamo, in tre sigilli" · B · carosello "Perché un produttore italiano" (5 slide) | prima settimana di dicembre 2026 |
+| `produzioni/2026-12-80-anni-e-feste` | tendireggia (carosello) · Natale · Capodanno · 80 anni (carosello) | da metà dicembre 2026 a gennaio 2027 |
+
 ## Rigenerare una produzione
 
 Servono Node con Playwright (Chromium) e Python 3 con Pillow e NumPy.

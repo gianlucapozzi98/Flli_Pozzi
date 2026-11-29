@@ -40,7 +40,9 @@ Su 1080 px nessun testo va sotto i 21 px, tranne i dettagli decorativi (per esem
    - Stampata "FRATELLI POZZI · DAL 1947": richiama la reggia personalizzata con il marchio del cliente.
    - Nei caroselli corre da una slide all'altra.
 2. **Il sigillo**: zincato e bulinato, con fiori di zincatura. Nei momenti dell'anniversario porta l'80 con la corona d'alloro marcato al laser. Chiude la reggia sull'ultima slide dei caroselli.
-3. **Le foto vere**: archivio storico, stabilimento di Caravaggio, stand in fiera e prodotti scontornati del catalogo. Si usano senza alterarne il contenuto.
+3. **Sigilli incisi con testo** ("1947", "ISO 9001", "Made in Italy", "Il vostro marchio"): presentano l'azienda senza mettere al centro un prodotto. Sono elementi grafici, non articoli di catalogo.
+4. **Reggia in acciaio**: grigia, con rigatura di laminazione. Insieme a PP rossa e PET verde racconta tutta la gamma e richiama il tricolore del logo.
+5. **Le foto vere**: archivio storico, stabilimento di Caravaggio, stand in fiera e prodotti scontornati del catalogo. Si usano senza alterarne il contenuto.
 
 ## Composizione
 
@@ -63,5 +65,6 @@ Su 1080 px nessun testo va sotto i 21 px, tranne i dettagli decorativi (per esem
 ## Note tecniche
 
 - Formato: 1080 × 1350 px, PNG.
+- Render 3D: con la camera a 0° i sigilli escono scuri; con la camera a 10° prendono luce. Se la camera è inclinata, usare `reggiaSatinata: true` perché la reggia non si schiarisca.
 - Caroselli: progettati come una sola tavola larga N × 1080 e tagliati in slide separate. La reggia è un'unica scena 3D esportata a riquadri, quindi i raccordi sono esatti.
 - Sorgenti e strumenti: `social/sistema/` (stile base, studio di render 3D, script di esportazione).

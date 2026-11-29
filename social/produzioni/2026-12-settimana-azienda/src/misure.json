@@ -1,0 +1,50 @@
+{
+ "A": {
+  "w": 96,
+  "regge": [
+   {
+    "y": 590,
+    "tinta": "rossa",
+    "sx": 330,
+    "testo": [
+     "1947"
+    ],
+    "capo": "destra"
+   },
+   {
+    "y": 830,
+    "tinta": "verde",
+    "sx": 560,
+    "testo": [
+     "ISO",
+     "9001"
+    ],
+    "capo": "sinistra"
+   },
+   {
+    "y": 1070,
+    "tinta": "acciaio",
+    "sx": 770,
+    "testo": [
+     "MADE IN",
+     "ITALY"
+    ],
+    "capo": "destra"
+   }
+  ],
+  "len": 259.20000000000005
+ },
+ "B": {
+  "n": 5,
+  "y": 1150,
+  "w": 50,
+  "sx": 5180
+ },
+ "C": {
+  "cx": 540,
+  "cy": 600,
+  "len": 1000,
+  "w": 110,
+  "ang": -8
+ }
+}

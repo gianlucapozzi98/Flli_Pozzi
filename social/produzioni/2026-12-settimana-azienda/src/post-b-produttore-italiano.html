@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Post B · Carosello · Perché un produttore italiano</title>
+<link rel="stylesheet" href="../../../sistema/base.css">
+<style>
+  .board { width: 5400px; }
+  .rule { position: absolute; height: 2px; background: rgba(255,255,255,0.16); }
+  .rule.strong { height: 3px; background: var(--red); }
+  .colh { position: absolute; top: 120px; font-family: 'M'; font-weight: 500; font-size: 21px; letter-spacing: 0.02em; }
+  .k { position: absolute; font-family: 'BC'; font-weight: 800; font-size: 92px; line-height: 0.9; color: #fff; text-transform: uppercase; letter-spacing: -0.01em; }
+  .us { position: absolute; width: 430px; font-family: 'B'; font-weight: 600; font-size: 35px; line-height: 1.24; color: #fff; }
+  .them { position: absolute; width: 400px; font-family: 'B'; font-weight: 500; font-size: 30px; line-height: 1.28; color: rgba(255,255,255,0.5); }
+  .us::before { content: ''; display: block; width: 26px; height: 6px; background: var(--red); margin-bottom: 18px; }
+  .them::before { content: ''; display: block; width: 26px; height: 6px; background: rgba(255,255,255,0.28); margin-bottom: 18px; }
+  .foot { position: absolute; top: 1214px; font-family: 'M'; font-weight: 500; font-size: 21px; color: rgba(255,255,255,0.62); }
+</style>
+</head><body>
+<div class="board bg-graphite">
+
+  <!-- ===== SLIDE 1 · apertura ===== -->
+  <div class="slide" style="left:0">
+    <div class="abs mono red" style="left:84px; top:110px; font-size:24px">Perché un produttore italiano</div>
+    <div class="abs display on-dark" style="left:78px; top:156px; font-size:134px; line-height:0.97; white-space:nowrap">Il prezzo<br>d’acquisto<br>è solo una parte<br><span class="red">del costo.</span></div>
+    <div class="abs body" style="left:84px; top:720px; width:860px; font-size:38px; line-height:1.28; color:rgba(255,255,255,0.86)">Conta quanto resta ferma la linea quando qualcosa si rompe.</div>
+    <div class="foot" style="left:84px">Cosa cambia, voce per voce&nbsp;&nbsp;→</div>
+  </div>
+
+  <!-- ===== SLIDE 2 · ricambi, assistenza ===== -->
+  <div class="slide" style="left:1080px"><div class="foot" style="left:84px">01 – 02 / 05</div></div>
+  <!-- ===== SLIDE 3 · documentazione, formazione ===== -->
+  <div class="slide" style="left:2160px"><div class="foot" style="left:84px">03 – 04 / 05</div></div>
+  <!-- ===== SLIDE 4 · personalizzazione ===== -->
+  <div class="slide" style="left:3240px">
+    <img class="abs" src="../render-3d/pb-campione.png" style="left:0; top:590px; width:1080px; height:440px" alt="">
+    <div class="abs mono" style="left:84px; top:1024px; font-size:19px; color:rgba(255,255,255,0.55)">Esempio: reggia blu con il marchio del cliente, chiusa dal suo sigillo.</div>
+    <div class="foot" style="left:84px">05 / 05</div>
+  </div>
+
+  <!-- ===== SLIDE 5 · chiusura ===== -->
+  <div class="slide" style="left:4320px">
+    <div class="abs display on-dark" style="left:78px; top:110px; font-size:150px; white-space:nowrap">Un produttore<br>italiano.<br><span class="red">Dal 1947.</span></div>
+    <div class="abs body" style="left:84px; top:600px; width:880px; font-size:34px; color:rgba(255,255,255,0.86)">Ricambi originali, assistenza in sede, documentazione e formazione: li gestiamo direttamente noi, a Caravaggio.</div>
+    <div class="abs" style="left:84px; top:830px; width:912px; border-top:3px solid var(--red); padding-top:22px">
+      <div class="mono" style="color:rgba(255,255,255,0.62)">Assistenza, ricambi e preventivi</div>
+      <div style="font-family:'BC'; font-weight:800; font-size:76px; line-height:1.05; color:#fff; margin-top:6px">fllipozzi.it</div>
+      <div class="mono" style="color:#fff; font-size:24px; margin-top:4px">+39 0363 350380</div>
+    </div>
+    <img class="abs" src="../../../assets/brand/logo-80-per-fondo-scuro.png" style="left:84px; top:1198px; height:88px" alt="">
+  </div>
+
+  <div id="tabella"></div>
+  <div id="reggia"></div>
+</div>
+<script>
+// Tabella di confronto distribuita su tre slide: le righe orizzontali corrono continue da una slide all'altra
+const t = document.getElementById('tabella');
+const X0 = 1080 + 84, X1 = 4320 - 84;
+const add = (h) => t.insertAdjacentHTML('beforeend', h);
+add(`<div class="rule strong" style="left:${X0}px; width:${X1 - X0}px; top:168px"></div>`);
+[580, 1000].forEach((y) => add(`<div class="rule" style="left:${X0}px; width:${X1 - X0}px; top:${y}px"></div>`));
+// intestazioni delle colonne su ogni slide, perché ogni slide si legga da sola
+[1080, 2160, 3240].forEach((x) => {
+  add(`<div class="colh" style="left:${x + 84}px; color:#fff">Fratelli Pozzi</div>`);
+  add(`<div class="colh" style="left:${x + 560}px; color:rgba(255,255,255,0.55)">Utensile d’importazione generico</div>`);
+});
+const righe = [
+  [1080, 210, 'Ricambi', 'Originali, forniti direttamente da noi', 'Da verificare modello per modello'],
+  [1080, 630, 'Assistenza tecnica', 'In sede a Caravaggio, per ogni tipo di reggiatrice', 'Non sempre disponibile in Italia'],
+  [2160, 210, 'Documentazione', 'Manuali, lista ricambi e certificazioni', 'Variabile'],
+  [2160, 630, 'Formazione', 'Per il vostro personale di manutenzione', 'Rara'],
+  [3240, 210, 'Personalizzazione', 'Reggia e sigilli con colore e marchio del cliente', 'Su grandi volumi'],
+];
+righe.forEach(([x, y, k, us, them]) => {
+  add(`<div class="k" style="left:${x + 80}px; top:${y}px">${k}</div>`);
+  add(`<div class="us" style="left:${x + 84}px; top:${y + 120}px">${us}</div>`);
+  add(`<div class="them" style="left:${x + 560}px; top:${y + 120}px">${them}</div>`);
+});
+// reggia continua (render 3D tagliato a riquadri)
+const Y = 1150, N = 5, r = document.getElementById('reggia');
+for (let i = 0; i < N; i++) r.insertAdjacentHTML('beforeend',
+  `<img class="abs" src="../render-3d/pb-reggia-${String(i + 1).padStart(2, '0')}.png" style="left:${i * 1080}px; top:${Y - 90}px; width:1080px; height:180px" alt="">`);
+</script>
+</body></html>
