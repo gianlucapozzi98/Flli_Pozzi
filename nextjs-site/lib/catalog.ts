@@ -1009,7 +1009,7 @@ export const PRODUCTS: Product[] = [
     category: 'carrelli-porta-reggia',
     name: 'FP 93',
     descKey: 'FP93',
-    short: { it: 'bobine PET e acciaio 9–32 mm, Ø 405 mm', en: 'PET and steel coils 9–32 mm, Ø 405 mm', fr: 'bobines PET et acier 9–32 mm, Ø 405 mm' },
+    short: { it: 'bobine PET e acciaio 9–32 mm, Ø 395/405 mm', en: 'PET and steel coils 9–32 mm, Ø 395/405 mm', fr: 'bobines PET et acier 9–32 mm, Ø 395/405 mm' },
     image: '/Immagini/carrello-porta-reggia-fp-93.png',
     specs: [
       {
@@ -1020,7 +1020,7 @@ export const PRODUCTS: Product[] = [
           fr: 'Polyester 9–32 mm ; acier trancanné 13–19 mm',
         },
       },
-      { label: 'core', value: '390 / 405 mm' },
+      { label: 'core', value: '395 / 405 mm' },
       { label: 'equipment', value: V.box },
     ],
     related: ['reggiatrici-a-batteria/gt-one', 'reggia/reggia-poliestere', 'reggia/reggia-acciaio'],

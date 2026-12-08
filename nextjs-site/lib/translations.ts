@@ -284,10 +284,10 @@ export const translations: Record<Lang, Record<string, string>> = {
     'prodotti.descriptions.SL3PN': 'Reggiatrice pneumatica senza sigillo per reggia in acciaio da mm 13, 16 e 19. Spessore max mm 0,6. Peso: 7 Kg.',
     // Descrizioni prodotti - Carrelli
     'prodotti.descriptions.GM15': 'Portabobine per reggia in plastica con cassetta porta tendireggia e sigilli. Adatto per bobine grandi con diametro interno da mm 395 o 405.',
-    'prodotti.descriptions.FP15': 'Carrello porta reggia per bobine in polipropilene mm 9 -19, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 150/200/280/405.',
-    'prodotti.descriptions.FP93': 'Carrello porta reggia per bobine in poliestere e acciaio da mm 9-32 e diametro interno 405 e acciaio con matassata mm 13-19 e diametro interno 405, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 390 o 405.',
+    'prodotti.descriptions.FP15': 'Portabobine per reggia in plastica con cassetta porta tendireggia e sigilli. Adatto per bobine grandi con diametro interno da mm 200 a 405.',
+    'prodotti.descriptions.FP93': 'Carrello per reggia PET e acciaio con cassetta porta tendireggia e sigilli. Adatto per bobine di reggia con diametro mm. 395 o 405.',
     'prodotti.descriptions.FP15S': 'Carrello porta reggia per bobine in polipropilene con diametro interno mm 200-280. Completo di freno e cassetta per contenere tendireggia e sigilli.',
-    'prodotti.descriptions.FP92': 'Carrello porta reggia per bobine in acciaio in rotoli monospira da 13 a 32 mm, completo di cassetta per contenere tendireggia e sigilli.',
+    'prodotti.descriptions.FP92': 'Carrello per reggia in acciaio con cassetta porta tendireggia e sigilli. Adatto per rotolo di reggia da mm 13 a 32.',
     'prodotti.descriptions.FP13': 'Carrello porta reggia per bobine tessili in poliestere con diam. int. mm 76 larghezza mm. 140 e 150.',
     
     // Footer
@@ -681,10 +681,10 @@ export const translations: Record<Lang, Record<string, string>> = {
     'prodotti.descriptions.SL3PN': 'Pneumatic strapping machine without seal for steel strapping from 13, 16 and 19 mm. Max thickness 0.6 mm. Weight: 7 kg.',
     // Descrizioni prodotti - Carrelli
     'prodotti.descriptions.GM15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter mm. 395 or 405.',
-    'prodotti.descriptions.FP15': 'Strapping trolley for polypropylene coils 9-19 mm, complete with box to contain strapping machines and seals. Internal diameter from 150/200/280/405 mm.',
-    'prodotti.descriptions.FP93': 'Strapping trolley for polyester and steel coils from 9-32 mm and internal diameter 405 and steel with wound 13-19 mm and internal diameter 405, complete with box to contain strapping machines and seals. Internal diameter from 390 or 405 mm.',
+    'prodotti.descriptions.FP15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter mm. 200 or 405.',
+    'prodotti.descriptions.FP93': 'Dispenser for PET and steel strap with container for strapping tool and seals. Suitable for strap coils with diameter mm. 395 or 405.',
     'prodotti.descriptions.FP15S': 'Strapping trolley for polypropylene coils with internal diameter 200-280 mm. Complete with brake and box to contain strapping machines and seals.',
-    'prodotti.descriptions.FP92': 'Strapping trolley for steel coils in single coil rolls from 13 to 32 mm, complete with box to contain strapping machines and seals.',
+    'prodotti.descriptions.FP92': 'Dispenser for steel strap with container for strapping tool and seals, suitable for strap coils types ribbon wound from 13 up to 32 mm.',
     'prodotti.descriptions.FP13': 'Strapping trolley for textile polyester coils with int. diam. 76 mm width 140 and 150 mm.',
     
     // Footer
@@ -1076,10 +1076,10 @@ export const translations: Record<Lang, Record<string, string>> = {
     'prodotti.descriptions.SL3PN': 'Cerceleuse pneumatique sans sceau pour cerceaux en acier de 13, 16 et 19 mm. Épaisseur max 0,6 mm. Poids: 7 kg.',
     // Descrizioni prodotti - Carrelli
     'prodotti.descriptions.GM15': 'Dévidoir pour feuillard plastique avec boîte porte-tendeur et scellés. Adapté aux grandes bobines avec diamètre intérieur de 395 ou 405 mm.',
-    'prodotti.descriptions.FP15': 'Chariot porte-cerceaux pour bobines en polypropylène 9-19 mm, complet de boîte pour contenir tendeur et sceaux. Diamètre interne de 150/200/280/405 mm.',
-    'prodotti.descriptions.FP93': 'Chariot porte-cerceaux pour bobines en polyester et acier de 9-32 mm et diamètre interne 405 et acier en bobine 13-19 mm et diamètre interne 405, complet de boîte pour contenir tendeur et sceaux. Diamètre interne de 390 ou 405 mm.',
+    'prodotti.descriptions.FP15': 'Dévidoir pour feuillard plastique avec boîte porte-tendeur et scellés. Adapté aux grandes bobines avec diamètre intérieur de 200 à 405 mm.',
+    'prodotti.descriptions.FP93': 'Dévidoir pour feuillard PET et acier avec boîte porte-tendeur et scellés. Adapté aux bobines de feuillard de diamètre 395 ou 405 mm.',
     'prodotti.descriptions.FP15S': 'Chariot porte-cerceaux pour bobines en polypropylène avec diamètre interne 200-280 mm. Complet de frein et boîte pour contenir tendeur et sceaux.',
-    'prodotti.descriptions.FP92': 'Chariot porte-cerceaux pour bobines en acier en rouleaux monospire de 13 à 32 mm, complet de boîte pour contenir tendeur et sceaux.',
+    'prodotti.descriptions.FP92': 'Dévidoir pour feuillard acier avec boîte porte-tendeur et scellés. Adapté aux rouleaux de feuillard en spires jointives de 13 à 32 mm.',
     'prodotti.descriptions.FP13': 'Chariot porte-cerceaux pour bobines textiles en polyester avec diam. int. 76 mm largeur 140 et 150 mm.',
     // Email translations
     'email.contact.subject': 'Nouvelle demande de contact de',

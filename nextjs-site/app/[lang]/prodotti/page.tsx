@@ -70,10 +70,10 @@ const reggiatrici = {
 
 const carrelli = [
   { name: 'GM 15', description: 'Portabobine per reggia in plastica con cassetta porta tendireggia e sigilli. Adatto per bobine grandi con diametro interno da mm 395 o 405.' },
-  { name: 'FP15', description: 'Carrello porta reggia per bobine in polipropilene mm 9 -19, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 150/200/280/405.' },
-  { name: 'FP 93', description: 'Carrello porta reggia per bobine in poliestere e acciaio da mm 9-32 e diametro interno 405 e acciaio con matassata mm 13-19 e diametro interno 405, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 390 o 405.' },
+  { name: 'FP15', description: 'Portabobine per reggia in plastica con cassetta porta tendireggia e sigilli. Adatto per bobine grandi con diametro interno da mm 200 a 405.' },
+  { name: 'FP 93', description: 'Carrello per reggia PET e acciaio con cassetta porta tendireggia e sigilli. Adatto per bobine di reggia con diametro mm. 395 o 405.' },
   { name: 'FP15S', description: 'Carrello porta reggia per bobine in polipropilene con diametro interno mm 200-280. Completo di freno e cassetta per contenere tendireggia e sigilli.' },
-  { name: 'FP 92', description: 'Carrello porta reggia per bobine in acciaio in rotoli monospira da 13 a 32 mm, completo di cassetta per contenere tendireggia e sigilli.' },
+  { name: 'FP 92', description: 'Carrello per reggia in acciaio con cassetta porta tendireggia e sigilli. Adatto per rotolo di reggia da mm 13 a 32.' },
   { name: 'FP13', description: 'Carrello porta reggia per bobine tessili in poliestere con diam. int. mm 76 larghezza mm. 140 e 150.' },
 ];
 
