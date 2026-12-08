@@ -26,7 +26,7 @@ export function GET() {
   ];
 
   for (const c of CATEGORIES) {
-    lines.push(`### [${c.name.it}](${url(categoryPath(c.slug))})`, '', c.intro.it, '');
+    lines.push(`### [${c.name.it}](${url(categoryPath(c.slug))})`, '', ...(c.intro ? [c.intro.it, ''] : []));
     for (const p of productsIn(c.slug)) {
       lines.push(`- [${productDisplayName(p, 'it')}](${url(productPath(p))}): ${p.short.it}${p.madeInItaly ? '. Prodotto a Caravaggio.' : ''}`);
     }

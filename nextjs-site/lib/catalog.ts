@@ -28,7 +28,7 @@ export type Category = {
   h1: L;
   metaTitle: L;
   metaDescription: L;
-  intro: L;
+  intro?: L;
   body: L;
   image: string;
   imageAlt: L;
@@ -425,11 +425,6 @@ export const CATEGORIES: Category[] = [
       it: 'Carrelli porta reggia (svolgitori) per bobine in PP, PET, acciaio e tessile, con cassetta per tendireggia e sigilli. Diametri interni da 76 a 405 mm.',
       en: 'Strap dispenser carts for PP, PET, steel and woven strapping coils, with a box for tensioner and seals. Core diameters from 76 to 405 mm.',
       fr: 'Dérouleurs pour bobines de feuillard PP, PET, acier et textile, avec caisson pour tendeur et chapes. Diamètres intérieurs de 76 à 405 mm.',
-    },
-    intro: {
-      it: 'Carrelli svolgitori per bobine di reggia in polipropilene, poliestere, acciaio e reggia tessile, con cassetta per tendireggia e sigilli. Per diametri interni da 76 a 405 mm.',
-      en: 'Dispenser carts for polypropylene, polyester, steel and woven strapping coils, with a box for tensioner and seals. For core diameters from 76 to 405 mm.',
-      fr: 'Dérouleurs pour bobines de feuillard polypropylène, polyester, acier et textile, avec caisson pour tendeur et chapes. Pour diamètres intérieurs de 76 à 405 mm.',
     },
     body: {
       it: 'Un carrello porta reggia tiene la bobina in ordine, la fa svolgere senza grovigli e porta utensile e sigilli vicino al collo da reggiare. Il modello si sceglie in base al materiale della reggia, alla larghezza e al diametro interno della bobina.',

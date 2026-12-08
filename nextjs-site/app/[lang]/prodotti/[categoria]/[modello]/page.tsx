@@ -232,7 +232,7 @@ export default async function ProductPage({ params }: Params) {
           <div className={`${styles.wrap} ${category.faq.length ? styles.two : ''}`}>
             <div className={styles.prose}>
               <h2 className={`${styles.h2} font-heading font-bold`}>{UI.description[lang]}</h2>
-              <p>{category.intro[lang]}</p>
+              {category.intro && <p>{category.intro[lang]}</p>}
               <p>{category.body[lang]}</p>
             </div>
             {category.faq.length > 0 && (

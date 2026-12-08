@@ -103,7 +103,7 @@ export default async function CategoryPage({ params }: Params) {
                 Fratelli Pozzi
               </p>
               <h1 className={`${styles.h1} font-heading font-bold`}>{category.h1[lang]}</h1>
-              <p className={styles.lead}>{category.intro[lang]}</p>
+              {category.intro && <p className={styles.lead}>{category.intro[lang]}</p>}
               <div className={styles.ctaRow}>
                 <Link href={quoteHref} className={`${styles.btn} ${styles.btnPrimary}`}>
                   {UI.quote[lang]}
