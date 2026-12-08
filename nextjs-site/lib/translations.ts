@@ -681,7 +681,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     'prodotti.descriptions.SL3PN': 'Pneumatic strapping machine without seal for steel strapping from 13, 16 and 19 mm. Max thickness 0.6 mm. Weight: 7 kg.',
     // Descrizioni prodotti - Carrelli
     'prodotti.descriptions.GM15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter mm. 395 or 405.',
-    'prodotti.descriptions.FP15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter mm. 200 or 405.',
+    'prodotti.descriptions.FP15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter from mm. 200 to 405.',
     'prodotti.descriptions.FP93': 'Dispenser for PET and steel strap with container for strapping tool and seals. Suitable for strap coils with diameter mm. 395 or 405.',
     'prodotti.descriptions.FP15S': 'Strapping trolley for polypropylene coils with internal diameter 200-280 mm. Complete with brake and box to contain strapping machines and seals.',
     'prodotti.descriptions.FP92': 'Dispenser for steel strap with container for strapping tool and seals, suitable for strap coils types ribbon wound from 13 up to 32 mm.',
