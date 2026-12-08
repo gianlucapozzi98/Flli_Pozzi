@@ -283,7 +283,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // Descrizioni prodotti - Reggiatrici pneumatiche acciaio senza sigillo
     'prodotti.descriptions.SL3PN': 'Reggiatrice pneumatica senza sigillo per reggia in acciaio da mm 13, 16 e 19. Spessore max mm 0,6. Peso: 7 Kg.',
     // Descrizioni prodotti - Carrelli
-    'prodotti.descriptions.GM15': 'Carrello porta reggia per bobine in polipropilene mm 9 -19, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 390 o 405.',
+    'prodotti.descriptions.GM15': 'Portabobine per reggia in plastica con cassetta porta tendireggia e sigilli. Adatto per bobine grandi con diametro interno da mm 395 o 405.',
     'prodotti.descriptions.FP15': 'Carrello porta reggia per bobine in polipropilene mm 9 -19, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 150/200/280/405.',
     'prodotti.descriptions.FP93': 'Carrello porta reggia per bobine in poliestere e acciaio da mm 9-32 e diametro interno 405 e acciaio con matassata mm 13-19 e diametro interno 405, completo di cassetta per contenere tendireggia e sigilli. Diametro interno da mm 390 o 405.',
     'prodotti.descriptions.FP15S': 'Carrello porta reggia per bobine in polipropilene con diametro interno mm 200-280. Completo di freno e cassetta per contenere tendireggia e sigilli.',
@@ -680,7 +680,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // Descrizioni prodotti - Reggiatrici pneumatiche acciaio senza sigillo
     'prodotti.descriptions.SL3PN': 'Pneumatic strapping machine without seal for steel strapping from 13, 16 and 19 mm. Max thickness 0.6 mm. Weight: 7 kg.',
     // Descrizioni prodotti - Carrelli
-    'prodotti.descriptions.GM15': 'Strapping trolley for polypropylene coils 9-19 mm, complete with box to contain strapping machines and seals. Internal diameter from 390 or 405 mm.',
+    'prodotti.descriptions.GM15': 'Dispenser for plastic strap with container for strapping tool and seals. Suitable for coils with inside diameter mm. 395 or 405.',
     'prodotti.descriptions.FP15': 'Strapping trolley for polypropylene coils 9-19 mm, complete with box to contain strapping machines and seals. Internal diameter from 150/200/280/405 mm.',
     'prodotti.descriptions.FP93': 'Strapping trolley for polyester and steel coils from 9-32 mm and internal diameter 405 and steel with wound 13-19 mm and internal diameter 405, complete with box to contain strapping machines and seals. Internal diameter from 390 or 405 mm.',
     'prodotti.descriptions.FP15S': 'Strapping trolley for polypropylene coils with internal diameter 200-280 mm. Complete with brake and box to contain strapping machines and seals.',
@@ -1075,7 +1075,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     // Descrizioni prodotti - Reggiatrici pneumatiche acciaio senza sigillo
     'prodotti.descriptions.SL3PN': 'Cerceleuse pneumatique sans sceau pour cerceaux en acier de 13, 16 et 19 mm. Épaisseur max 0,6 mm. Poids: 7 kg.',
     // Descrizioni prodotti - Carrelli
-    'prodotti.descriptions.GM15': 'Chariot porte-cerceaux pour bobines en polypropylène 9-19 mm, complet de boîte pour contenir tendeur et sceaux. Diamètre interne de 390 ou 405 mm.',
+    'prodotti.descriptions.GM15': 'Dévidoir pour feuillard plastique avec boîte porte-tendeur et scellés. Adapté aux grandes bobines avec diamètre intérieur de 395 ou 405 mm.',
     'prodotti.descriptions.FP15': 'Chariot porte-cerceaux pour bobines en polypropylène 9-19 mm, complet de boîte pour contenir tendeur et sceaux. Diamètre interne de 150/200/280/405 mm.',
     'prodotti.descriptions.FP93': 'Chariot porte-cerceaux pour bobines en polyester et acier de 9-32 mm et diamètre interne 405 et acier en bobine 13-19 mm et diamètre interne 405, complet de boîte pour contenir tendeur et sceaux. Diamètre interne de 390 ou 405 mm.',
     'prodotti.descriptions.FP15S': 'Chariot porte-cerceaux pour bobines en polypropylène avec diamètre interne 200-280 mm. Complet de frein et boîte pour contenir tendeur et sceaux.',
