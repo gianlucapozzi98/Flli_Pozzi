@@ -49,7 +49,13 @@ const legacyRedirects = [
 
   // Sigilli (la categoria /prodotti/sigilli oggi esiste: solo i vecchi allegati)
   { source: '/prodotti/sigilli/sigillo-overlap', destination: '/prodotti/sigilli/sigilli-reggia-acciaio' },
-  { source: '/prodotti/sigilli/:old(sigillo-grip|sigillo-k5a|sigillo-k5d|sigillo-k8a|sigillo-k8d|sigillo-tipo-a)', destination: '/prodotti/sigilli/sigilli-reggia-plastica' },
+  { source: '/prodotti/sigilli/:old(sigillo-k5a|sigillo-k8a)', destination: '/prodotti/sigilli/sigilli-bulinati-lucidi' },
+  { source: '/prodotti/sigilli/:old(sigillo-k5d|sigillo-k8d)', destination: '/prodotti/sigilli/sigilli-bulinati-zincati' },
+  { source: '/prodotti/sigilli/sigillo-grip', destination: '/prodotti/sigilli/sigilli-zincati-grip' },
+  { source: '/prodotti/sigilli/sigillo-tipo-a', destination: '/prodotti/sigilli' },
+  // Scheda unica "sigilli per reggia in plastica", divisa nel 2026 in tre schede per tipo
+  { source: '/prodotti/sigilli/sigilli-reggia-plastica', destination: '/prodotti/sigilli' },
+  { source: '/:lang(en|fr)/prodotti/sigilli/sigilli-reggia-plastica', destination: '/:lang/prodotti/sigilli' },
   { source: '/prodotti/sigilli/attachment/:path*', destination: '/prodotti/sigilli' },
   { source: '/prodotti/sigilliacciaio', destination: '/prodotti/sigilli/sigilli-reggia-acciaio' },
 

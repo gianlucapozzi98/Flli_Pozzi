@@ -43,7 +43,9 @@ const CODE_LINKS: { href: string; label: L }[] = [
   { href: '/prodotti/reggia/reggia-polipropilene', label: { it: 'Reggia in polipropilene', en: 'Polypropylene strapping', fr: 'Feuillard polypropylène' } },
   { href: '/prodotti/reggia/reggia-poliestere', label: { it: 'Reggia in poliestere', en: 'Polyester strapping', fr: 'Feuillard polyester' } },
   { href: '/prodotti/reggia/reggia-acciaio', label: { it: 'Reggia in acciaio', en: 'Steel strapping', fr: 'Feuillard acier' } },
-  { href: '/prodotti/sigilli/sigilli-reggia-plastica', label: { it: 'Sigilli per reggia in plastica', en: 'Seals for plastic strap', fr: 'Chapes pour feuillard plastique' } },
+  { href: '/prodotti/sigilli/sigilli-bulinati-lucidi', label: { it: 'Sigilli bulinati lucidi', en: 'Polished embossed seals', fr: 'Chapes crantées brillantes' } },
+  { href: '/prodotti/sigilli/sigilli-bulinati-zincati', label: { it: 'Sigilli bulinati zincati', en: 'Zinc-coated embossed seals', fr: 'Chapes crantées zinguées' } },
+  { href: '/prodotti/sigilli/sigilli-zincati-grip', label: { it: 'Sigilli zincati Grip', en: 'Zinc-coated Grip seals', fr: 'Chapes zinguées Grip' } },
   { href: '/prodotti/sigilli/sigilli-reggia-acciaio', label: { it: 'Sigilli overlap per acciaio', en: 'Overlap seals for steel', fr: 'Chapes overlap pour acier' } },
 ];
 

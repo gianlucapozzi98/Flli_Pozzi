@@ -583,7 +583,7 @@ export default function Prodotti() {
           <div className="flex flex-col items-center" style={{ maxWidth: '1320px', margin: '0 auto', padding: '0 1rem' }}>
             <h2 className="text-4xl font-bold text-center font-heading w-full" style={{ marginTop: '2.8rem', marginBottom: '2.8rem' }}>
               {/* Titolo collegato alla pagina categoria (link interni per la SEO) */}
-              <Link href={lp('/prodotti/sigilli/sigilli-reggia-plastica')} className="hover:text-primary transition-colors">{t('prodotti.sections.sigilli.plastica')}</Link>
+              <Link href={lp('/prodotti/sigilli')} className="hover:text-primary transition-colors">{t('prodotti.sections.sigilli.plastica')}</Link>
             </h2>
             <p className="text-center text-text-light mb-6" style={{ marginBottom: '2rem', fontSize: '18px' }}>
               {t('prodotti.description.plastica')}

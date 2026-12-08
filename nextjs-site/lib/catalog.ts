@@ -521,7 +521,7 @@ export const PRODUCTS: Product[] = [
     image: '/Immagini/tendireggia-manuale-cp2000.png',
     specs: manualSpecs({ it: 'Dal basso verso l’alto', en: 'Bottom to top', fr: 'Du bas vers le haut' }),
     madeInItaly: true,
-    related: ['sigilli/sigilli-reggia-plastica', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/gm-15'],
+    related: ['sigilli/sigilli-bulinati-lucidi', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/gm-15'],
     finder: { materials: ['pp'], power: 'man', widths: [13, 15, 16] },
   },
   {
@@ -533,7 +533,7 @@ export const PRODUCTS: Product[] = [
     image: '/Immagini/tendireggia-manuale-best.png',
     specs: manualSpecs({ it: 'Dall’alto verso il basso', en: 'Top to bottom', fr: 'Du haut vers le bas' }),
     madeInItaly: true,
-    related: ['sigilli/sigilli-reggia-plastica', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/fp-15'],
+    related: ['sigilli/sigilli-bulinati-lucidi', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/fp-15'],
     finder: { materials: ['pp'], power: 'man', widths: [13, 15, 16] },
   },
   {
@@ -549,7 +549,7 @@ export const PRODUCTS: Product[] = [
       fr: 'Du haut vers le bas avec multiplicateur de tension',
     }),
     madeInItaly: true,
-    related: ['sigilli/sigilli-reggia-plastica', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/fp-15s'],
+    related: ['sigilli/sigilli-bulinati-lucidi', 'reggia/reggia-polipropilene', 'carrelli-porta-reggia/fp-15s'],
     finder: { materials: ['pp'], power: 'man', widths: [13, 15, 16] },
   },
   // Reggiatrici a batteria
@@ -827,7 +827,7 @@ export const PRODUCTS: Product[] = [
         ],
       },
     ],
-    related: ['tendireggia-manuali/cp2000', 'sigilli/sigilli-reggia-plastica', 'carrelli-porta-reggia/gm-15'],
+    related: ['tendireggia-manuali/cp2000', 'sigilli/sigilli-bulinati-lucidi', 'carrelli-porta-reggia/gm-15'],
   },
   {
     slug: 'reggia-poliestere',
@@ -904,44 +904,91 @@ export const PRODUCTS: Product[] = [
   },
   // Sigilli
   {
-    slug: 'sigilli-reggia-plastica',
+    slug: 'sigilli-bulinati-lucidi',
     category: 'sigilli',
-    name: 'K5A · K8A · K5D · K8D · Grip',
-    title: { it: 'Sigilli per reggia in plastica', en: 'Seals for plastic strapping', fr: 'Chapes pour feuillard plastique' },
+    name: 'K5A · K8A',
+    title: { it: 'Sigilli bulinati lucidi per reggia in plastica', en: 'Polished embossed seals for plastic strapping', fr: 'Chapes crantées brillantes pour feuillard plastique' },
     description: {
-      it: 'Prodotti in acciaio lucido o zincato, con superficie liscia o bulinata. A richiesta con marchio del cliente.',
-      en: 'Made of polished or zinc-coated steel, with smooth or chiseled finish, and, by request, with customer’s trademark.',
-      fr: 'Fabriquées en acier brillant ou zingué, avec surface lisse ou crantée. Sur demande avec le logo du client.',
+      it: 'Sigilli in acciaio lucido con superficie bulinata, per reggia in plastica (PP e PET) da 13 e 16 mm. Da usare con i tendireggia manuali. A richiesta con marchio del cliente.',
+      en: 'Polished steel seals with embossed finish, for 13 and 16 mm plastic strap (PP and PET). For use with manual tensioners. By request, with customer’s trademark.',
+      fr: 'Chapes en acier brillant à surface crantée, pour feuillard plastique (PP et PET) de 13 et 16 mm. À utiliser avec les tendeurs manuels. Sur demande avec le logo du client.',
     },
-    short: { it: '13 e 16 mm, lucidi o zincati', en: '13 and 16 mm, polished or galvanised', fr: '13 et 16 mm, brillantes ou zinguées' },
+    short: { it: 'acciaio lucido bulinato, 13 e 16 mm', en: 'polished embossed steel, 13 and 16 mm', fr: 'acier brillant cranté, 13 et 16 mm' },
     image: '/Immagini/sigilli-bulinati-lucidi.png',
     specs: [
       { label: 'strap', value: V.pppet },
       { label: 'width', value: '13 – 16 mm' },
-      {
-        label: 'finish',
-        value: {
-          it: 'Bulinati lucidi, bulinati zincati, zincati',
-          en: 'Embossed polished, embossed galvanised, galvanised',
-          fr: 'Crantées brillantes, crantées zinguées, zinguées',
-        },
-      },
+      { label: 'finish', value: { it: 'Acciaio lucido, superficie bulinata', en: 'Polished steel, embossed finish', fr: 'Acier brillant, surface crantée' } },
       { label: 'custom', value: V.brandOnly },
     ],
     tables: [
       {
-        head: ['prodotti.table.article', { it: 'Finitura', en: 'Finish', fr: 'Finition' }, 'prodotti.table.dimensions', 'prodotti.table.quantity'],
+        head: ['prodotti.table.article', 'prodotti.table.dimensions', 'prodotti.table.quantity'],
         rows: [
-          ['K5A', 'prodotti.sections.sigilli.bulinatiLucidi', '13 x 28 x 0,5', '3.000'],
-          ['K8A', 'prodotti.sections.sigilli.bulinatiLucidi', '16 x 28 x 0,5', '2.000'],
-          ['K5D', 'prodotti.sections.sigilli.bulinatiZincati', '13 x 28 x 0,5', '3.000'],
-          ['K8D', 'prodotti.sections.sigilli.bulinatiZincati', '16 x 28 x 0,5', '2.000'],
-          ['Grip 13', 'prodotti.sections.sigilli.zincati', '13 x 30 x 0,9', '1.000'],
-          ['Grip 16', 'prodotti.sections.sigilli.zincati', '16 x 30 x 0,9', '1.000'],
+          ['K5A', '13 x 28 x 0,5', '3.000'],
+          ['K8A', '16 x 28 x 0,5', '2.000'],
         ],
       },
     ],
-    related: ['tendireggia-manuali/cp2000', 'tendireggia-manuali/best', 'reggia/reggia-polipropilene'],
+    related: ['sigilli/sigilli-bulinati-zincati', 'tendireggia-manuali/cp2000', 'reggia/reggia-polipropilene'],
+  },
+  {
+    slug: 'sigilli-bulinati-zincati',
+    category: 'sigilli',
+    name: 'K5D · K8D',
+    title: { it: 'Sigilli bulinati zincati per reggia in plastica', en: 'Zinc-coated embossed seals for plastic strapping', fr: 'Chapes crantées zinguées pour feuillard plastique' },
+    description: {
+      it: 'Sigilli in acciaio zincato con superficie bulinata, per reggia in plastica (PP e PET) da 13 e 16 mm. Da usare con i tendireggia manuali. A richiesta con marchio del cliente.',
+      en: 'Zinc-coated steel seals with embossed finish, for 13 and 16 mm plastic strap (PP and PET). For use with manual tensioners. By request, with customer’s trademark.',
+      fr: 'Chapes en acier zingué à surface crantée, pour feuillard plastique (PP et PET) de 13 et 16 mm. À utiliser avec les tendeurs manuels. Sur demande avec le logo du client.',
+    },
+    short: { it: 'acciaio zincato bulinato, 13 e 16 mm', en: 'zinc-coated embossed steel, 13 and 16 mm', fr: 'acier zingué cranté, 13 et 16 mm' },
+    image: '/Immagini/sigilli-bulinati-zincati.png',
+    specs: [
+      { label: 'strap', value: V.pppet },
+      { label: 'width', value: '13 – 16 mm' },
+      { label: 'finish', value: { it: 'Acciaio zincato, superficie bulinata', en: 'Zinc-coated steel, embossed finish', fr: 'Acier zingué, surface crantée' } },
+      { label: 'custom', value: V.brandOnly },
+    ],
+    tables: [
+      {
+        head: ['prodotti.table.article', 'prodotti.table.dimensions', 'prodotti.table.quantity'],
+        rows: [
+          ['K5D', '13 x 28 x 0,5', '3.000'],
+          ['K8D', '16 x 28 x 0,5', '2.000'],
+        ],
+      },
+    ],
+    related: ['sigilli/sigilli-bulinati-lucidi', 'tendireggia-manuali/best', 'reggia/reggia-polipropilene'],
+  },
+  {
+    slug: 'sigilli-zincati-grip',
+    category: 'sigilli',
+    name: 'Grip 13 · Grip 16',
+    title: { it: 'Sigilli zincati Grip per reggia in plastica', en: 'Zinc-coated Grip seals for plastic strapping', fr: 'Chapes zinguées Grip pour feuillard plastique' },
+    description: {
+      it: 'Sigilli Grip in acciaio zincato, spessore 0,9 mm, per reggia in plastica (PP e PET) da 13 e 16 mm. Da usare con i tendireggia manuali. A richiesta con marchio del cliente.',
+      en: 'Grip seals in zinc-coated steel, 0.9 mm thick, for 13 and 16 mm plastic strap (PP and PET). For use with manual tensioners. By request, with customer’s trademark.',
+      fr: 'Chapes Grip en acier zingué, épaisseur 0,9 mm, pour feuillard plastique (PP et PET) de 13 et 16 mm. À utiliser avec les tendeurs manuels. Sur demande avec le logo du client.',
+    },
+    short: { it: 'acciaio zincato, 13 e 16 mm', en: 'zinc-coated steel, 13 and 16 mm', fr: 'acier zingué, 13 et 16 mm' },
+    image: '/Immagini/sigillo-zincato.png',
+    specs: [
+      { label: 'strap', value: V.pppet },
+      { label: 'width', value: '13 – 16 mm' },
+      { label: 'finish', value: { it: 'Acciaio zincato', en: 'Zinc-coated steel', fr: 'Acier zingué' } },
+      { label: 'custom', value: V.brandOnly },
+    ],
+    tables: [
+      {
+        head: ['prodotti.table.article', 'prodotti.table.dimensions', 'prodotti.table.quantity'],
+        rows: [
+          ['Grip 13', '13 x 30 x 0,9', '1.000'],
+          ['Grip 16', '16 x 30 x 0,9', '1.000'],
+        ],
+      },
+    ],
+    related: ['sigilli/sigilli-bulinati-lucidi', 'tendireggia-manuali/plr-g', 'reggia/reggia-poliestere'],
   },
   {
     slug: 'sigilli-reggia-acciaio',
@@ -987,7 +1034,7 @@ export const PRODUCTS: Product[] = [
       { label: 'core', value: '395 / 405 mm' },
       { label: 'equipment', value: V.box },
     ],
-    related: ['tendireggia-manuali/cp2000', 'reggia/reggia-polipropilene', 'sigilli/sigilli-reggia-plastica'],
+    related: ['tendireggia-manuali/cp2000', 'reggia/reggia-polipropilene', 'sigilli/sigilli-bulinati-lucidi'],
   },
   {
     slug: 'fp-15',
@@ -1002,7 +1049,7 @@ export const PRODUCTS: Product[] = [
       { label: 'core', value: '150 / 200 / 280 / 405 mm' },
       { label: 'equipment', value: V.box },
     ],
-    related: ['tendireggia-manuali/best', 'reggia/reggia-polipropilene', 'sigilli/sigilli-reggia-plastica'],
+    related: ['tendireggia-manuali/best', 'reggia/reggia-polipropilene', 'sigilli/sigilli-bulinati-lucidi'],
   },
   {
     slug: 'fp-93',
@@ -1037,7 +1084,7 @@ export const PRODUCTS: Product[] = [
       { label: 'core', value: '200 – 280 mm' },
       { label: 'equipment', value: V.boxBrake },
     ],
-    related: ['tendireggia-manuali/plr-g', 'reggia/reggia-polipropilene', 'sigilli/sigilli-reggia-plastica'],
+    related: ['tendireggia-manuali/plr-g', 'reggia/reggia-polipropilene', 'sigilli/sigilli-bulinati-lucidi'],
   },
   {
     slug: 'fp-92',
@@ -1120,9 +1167,9 @@ export function productDisplayName(p: Product, lang: Lang): string {
 
 /** Nomi usati nella vecchia pagina /prodotti → scheda prodotto */
 const LEGACY_NAME_TO_PATH: Record<string, string> = {
-  'Bulinati lucidi': '/prodotti/sigilli/sigilli-reggia-plastica',
-  'Bulinati zincati': '/prodotti/sigilli/sigilli-reggia-plastica',
-  Zincati: '/prodotti/sigilli/sigilli-reggia-plastica',
+  'Bulinati lucidi': '/prodotti/sigilli/sigilli-bulinati-lucidi',
+  'Bulinati zincati': '/prodotti/sigilli/sigilli-bulinati-zincati',
+  Zincati: '/prodotti/sigilli/sigilli-zincati-grip',
   Overlap: '/prodotti/sigilli/sigilli-reggia-acciaio',
 };
 
