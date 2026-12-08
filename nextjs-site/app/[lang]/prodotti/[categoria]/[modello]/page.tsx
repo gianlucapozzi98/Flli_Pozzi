@@ -229,12 +229,14 @@ export default async function ProductPage({ params }: Params) {
         ))}
 
         <section className={styles.section}>
-          <div className={`${styles.wrap} ${category.faq.length ? styles.two : ''}`}>
-            <div className={styles.prose}>
-              <h2 className={`${styles.h2} font-heading font-bold`}>{UI.description[lang]}</h2>
-              {category.intro && <p>{category.intro[lang]}</p>}
-              <p>{category.body[lang]}</p>
-            </div>
+          <div className={`${styles.wrap} ${category.intro && category.faq.length ? styles.two : ''}`}>
+            {category.intro && (
+              <div className={styles.prose}>
+                <h2 className={`${styles.h2} font-heading font-bold`}>{UI.description[lang]}</h2>
+                <p>{category.intro[lang]}</p>
+                <p>{category.body[lang]}</p>
+              </div>
+            )}
             {category.faq.length > 0 && (
               <div>
                 <h2 className={`${styles.h2} font-heading font-bold`}>{UI.faq[lang]}</h2>
