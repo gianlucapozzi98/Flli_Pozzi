@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Carosello — Verso gli 80 anni</title>
+<link rel="stylesheet" href="../../../assets/base.css">
+<style>
+  /* Panoramic composition: 5 slides x 1080 = 5400 x 1350. A red timeline runs through all of them. */
+  .pano { position: relative; width: 5400px; height: 1350px; background: var(--paper); overflow: hidden; }
+  .s { position: absolute; top: 0; width: 1080px; height: 1350px; }
+  .s1 { left: 0; } .s2 { left: 1080px; } .s3 { left: 2160px; } .s4 { left: 3240px; } .s5 { left: 4320px; }
+
+  .tag { position: absolute; left: var(--side); top: 96px; font-size: 22px; color: var(--mute); text-transform: uppercase;
+    display: flex; gap: 18px; align-items: center; }
+  .tag i { display: block; width: 44px; height: 4px; background: var(--red); }
+  .pager { position: absolute; right: var(--side); top: 96px; font-size: 22px; color: var(--mute); }
+
+  .year { font-family: 'Barlow Condensed'; font-weight: 800; color: var(--red); line-height: .8; letter-spacing: -.015em; }
+  .h { font-family: 'Barlow Condensed'; font-weight: 700; text-transform: uppercase; line-height: .95; }
+  .h small { display: block; margin-top: 12px; font-family: 'Plex Mono'; font-weight: 400; font-size: 24px; color: var(--mute);
+    text-transform: none; letter-spacing: .02em; }
+  .p { font-size: 42px; line-height: 1.16; font-weight: 600; }
+  .p small { display: block; margin-top: 16px; font-family: 'Plex Mono'; font-weight: 400; font-size: 23px; line-height: 1.45; color: var(--mute); }
+
+  /* timeline */
+  .tl { position: absolute; left: 96px; top: 1158px; width: 5208px; height: 6px; background: var(--red); }
+  .dot { position: absolute; top: 1149px; width: 24px; height: 24px; margin-left: -12px; border-radius: 50%;
+    background: var(--paper); border: 6px solid var(--red); }
+  .dot.big { top: 1137px; width: 48px; height: 48px; margin-left: -24px; background: var(--red); }
+  .tl-l { position: absolute; top: 1200px; font-family: 'Plex Mono'; font-weight: 500; font-size: 22px; color: var(--ink);
+    text-transform: uppercase; letter-spacing: .06em; transform: translateX(-12px); }
+  .tl-l span { color: var(--mute); font-weight: 400; }
+</style>
+</head>
+<body data-slides="5">
+<div class="pano">
+
+  <!-- 1 · cover -->
+  <section class="s s1">
+    <div class="tag mono"><i></i>1947 — 2027</div>
+    <img src="../../../assets/images/corona-80-dark.png" alt="80 anni Fratelli Pozzi" style="position:absolute; left:584px; top:160px; width:400px;">
+    <h1 class="h" style="position:absolute; left:96px; top:640px; font-weight:800; font-size:176px; line-height:.88;">Verso<br>gli <span style="color:var(--red)">80</span> anni</h1>
+    <p class="mono" style="position:absolute; left:96px; top:990px; font-size:26px; color:var(--mute);">Towards our 80th anniversary</p>
+    <p class="mono" style="position:absolute; right:96px; top:1080px; font-size:24px; font-weight:500;">Scorri →</p>
+  </section>
+
+  <!-- 2 · 1947 -->
+  <section class="s s2">
+    <div class="pager mono">02/05</div>
+    <div class="year" style="position:absolute; left:84px; top:150px; font-size:360px;">1947</div>
+    <h2 class="h" style="position:absolute; left:96px; top:500px; font-size:84px;">Nasce l’officina<small>The workshop opens</small></h2>
+    <p class="p" style="position:absolute; left:96px; top:690px; width:860px;">Fratelli Pozzi apre come officina meccanica artigiana nella Bergamasca.
+      <small>Fratelli Pozzi starts as a small machine shop in the Bergamo area.</small></p>
+  </section>
+
+  <!-- 3 · 1949 -->
+  <section class="s s3">
+    <div class="pager mono">03/05</div>
+    <img src="../../../assets/images/fratelli-pozzi-foto-storica-1949.jpg" alt="Stand Fratelli Pozzi, Parma 1949"
+      style="position:absolute; left:470px; top:150px; width:514px; height:663px; object-fit:cover; filter: sepia(.25) contrast(1.04);">
+    <p class="mono" style="position:absolute; left:470px; top:828px; font-size:18px; color:var(--mute);">Parma, settembre 1949 · foto d’archivio</p>
+    <div class="year" style="position:absolute; left:88px; top:150px; font-size:170px;">1949</div>
+    <h2 class="h" style="position:absolute; left:96px; top:310px; width:340px; font-size:72px;">In fiera a Parma<small>At the Parma fair</small></h2>
+    <p class="p" style="position:absolute; left:96px; top:900px; width:880px; font-size:38px;">Da Treviglio alla 4ª Mostra Internazionale delle Conserve, con gli articoli per l’imballaggio.
+      <small>From Treviglio to the 4th International Canned Food Exhibition, with packaging equipment.</small></p>
+  </section>
+
+  <!-- 4 · today -->
+  <section class="s s4">
+    <img src="../../../assets/images/stabilimento-fratelli-pozzi-caravaggio.png" alt="Stabilimento Fratelli Pozzi a Caravaggio"
+      style="position:absolute; left:0; top:0; width:1080px; height:600px; object-fit:cover; object-position: 50% 60%;">
+    <div class="pager mono" style="color:#fff; font-weight:500; top:88px; padding:6px 12px; margin-right:-12px; background:rgba(27,30,34,.55);">04/05</div>
+    <div class="year" style="position:absolute; left:88px; top:660px; font-size:170px;">OGGI</div>
+    <h2 class="h" style="position:absolute; left:420px; top:672px; font-size:72px;">A Caravaggio<small>Today, in Caravaggio</small></h2>
+    <p class="p" style="position:absolute; left:96px; top:860px; width:880px; font-size:38px;">Produzione, magazzino e assistenza sotto lo stesso tetto, con una rete commerciale in gran parte del mondo.
+      <small>Production, warehouse and service under one roof, with a sales network across much of the world.</small></p>
+  </section>
+
+  <!-- 5 · 2027 -->
+  <section class="s s5">
+    <div class="pager mono">05/05</div>
+    <img src="../../../assets/images/tendireggia-manuale-best.png" alt="Tendireggia manuale BEST"
+      style="position:absolute; left:470px; top:120px; width:680px; filter: drop-shadow(-18px 26px 22px rgba(27,30,34,.22));">
+    <div class="year" style="position:absolute; left:84px; top:150px; font-size:250px;">2027</div>
+    <h2 class="h" style="position:absolute; left:96px; top:380px; font-size:84px;">80 anni<small>80 years</small></h2>
+    <p class="p" style="position:absolute; left:96px; top:560px; width:540px; font-size:40px;">Ottant’anni di reggiatura, sempre con i tendireggia prodotti in Italia.
+      <small>Eighty years of strapping, still with tensioners made in Italy.</small></p>
+    <img src="../../../assets/images/fp-logo-dark-text.png" alt="Fratelli Pozzi" style="position:absolute; left:96px; top:930px; height:130px;">
+  </section>
+
+  <!-- timeline across the whole carousel -->
+  <div class="tl"></div>
+  <div class="dot" style="left:96px"></div>
+  <div class="dot" style="left:1176px"></div><div class="tl-l" style="left:1176px">1947 <span>· officina</span></div>
+  <div class="dot" style="left:2256px"></div><div class="tl-l" style="left:2256px">1949 <span>· Parma</span></div>
+  <div class="dot" style="left:3336px"></div><div class="tl-l" style="left:3336px">Oggi <span>· Caravaggio</span></div>
+  <div class="dot" style="left:4416px"></div><div class="tl-l" style="left:4416px">2027 <span>· 80 anni</span></div>
+  <div class="dot big" style="left:5304px"></div>
+</div>
+</body>
+</html>

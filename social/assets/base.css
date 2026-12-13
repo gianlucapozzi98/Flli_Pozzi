@@ -1,0 +1,31 @@
+/* Fratelli Pozzi — social art direction "Officina": shared tokens and fonts. */
+@font-face { font-family: 'Barlow'; font-weight: 400; src: url('fonts/barlow-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 500; src: url('fonts/barlow-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-weight: 600; src: url('fonts/barlow-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 500; src: url('fonts/barlow-condensed-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 600; src: url('fonts/barlow-condensed-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('fonts/barlow-condensed-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 800; src: url('fonts/barlow-condensed-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plex Mono'; font-weight: 400; src: url('fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plex Mono'; font-weight: 500; src: url('fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2'); }
+
+:root {
+  --red: #E30613;
+  --red-dark: #B8050F;
+  --ink: #1B1E22;
+  --graphite: #22262B;
+  --graphite-2: #2E333A;
+  --mute: #596169;
+  --steel: #EDEFF2;
+  --steel-2: #E1E5E9;
+  --line: #D2D7DC;
+  --paper: #F2F0EC;
+  --pet: #17845A;
+  --side: 96px;            /* side margin: well inside the 60px grid-crop safe zone */
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #000; }
+body { font-family: 'Barlow', sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.cond { font-family: 'Barlow Condensed', sans-serif; }
+.mono { font-family: 'Plex Mono', monospace; letter-spacing: .04em; }

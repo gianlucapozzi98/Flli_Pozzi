@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Anteprima feed — batch 001</title>
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+  /* Simulated profile grid: posts appear cropped to 3:4 (centre crop of the 1080x1350 graphic). Newest first. */
+  body { background: #fff; }
+  .phone { width: 1080px; background: #fff; padding: 48px 0 40px; }
+  .head { display: flex; align-items: center; gap: 44px; padding: 0 48px 36px; }
+  .avatar { width: 168px; height: 168px; border-radius: 50%; background: #fff; border: 2px solid #DBDBDB;
+    display: grid; place-items: center; overflow: hidden; }
+  .avatar img { width: 120px; }
+  .user { font-family: 'Barlow'; font-weight: 600; font-size: 38px; color: #111; }
+  .bio { margin-top: 8px; font-size: 26px; color: #444; line-height: 1.35; }
+  .note { margin-top: 10px; font-family: 'Plex Mono'; font-size: 18px; color: #8E8E8E; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .cell { position: relative; aspect-ratio: 3 / 4; background: #EFEFEF; overflow: hidden; }
+  .cell img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+  .cell .ico { position: absolute; top: 14px; right: 14px; width: 30px; height: 30px; }
+  .old { display: grid; place-items: center; font-family: 'Plex Mono'; font-size: 20px; color: #A0A0A0; text-align: center; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="head">
+    <div class="avatar"><img src="../../assets/images/fp-logo-dark-text.png" alt=""></div>
+    <div>
+      <div class="user">flli.pozzi.srl</div>
+      <div class="bio">Fratelli Pozzi · Caravaggio (BG) · dal 1947</div>
+      <div class="note">Simulazione della griglia profilo (ritaglio 3:4) · batch 001</div>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="cell"><img src="verso-80-anni/slide-01.png"><svg class="ico" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="14" rx="2" fill="#1B1E22"/><path d="M4 7v12a2 2 0 0 0 2 2h12" stroke="#1B1E22" stroke-width="2" fill="none"/></svg></div>
+    <div class="cell"><img src="natale/post.png"></div>
+    <div class="cell"><img src="reggia-pp-pet-acciaio/slide-01.png"><svg class="ico" viewBox="0 0 24 24"><rect x="7" y="3" width="14" height="14" rx="2" fill="#1B1E22"/><path d="M4 7v12a2 2 0 0 0 2 2h12" stroke="#1B1E22" stroke-width="2" fill="none"/></svg></div>
+    <div class="cell"><img src="assistenza/post.png"></div>
+    <div class="cell old">post<br>precedenti</div>
+    <div class="cell old">post<br>precedenti</div>
+  </div>
+</div>
+</body>
+</html>

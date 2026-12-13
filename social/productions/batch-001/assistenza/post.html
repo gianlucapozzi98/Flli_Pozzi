@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Assistenza — La reggiatrice si è fermata?</title>
+<link rel="stylesheet" href="../../../assets/base.css">
+<style>
+  .slide { background: var(--red); color: #fff; }
+  /* soft light from the top-left so the red is not flat */
+  .slide::before { content: ''; position: absolute; inset: 0;
+    background: radial-gradient(1100px 900px at 15% 10%, rgba(255,255,255,.10), transparent 60%),
+                radial-gradient(900px 700px at 100% 75%, rgba(0,0,0,.18), transparent 70%); }
+
+  .kicker { position: absolute; left: var(--side); top: 96px; display: flex; align-items: center; gap: 18px;
+    font-size: 24px; font-weight: 500; text-transform: uppercase; }
+  .kicker i { display: block; width: 56px; height: 4px; background: #fff; }
+
+  h1 { position: absolute; left: var(--side); top: 166px; width: 900px;
+    font-weight: 800; font-size: 150px; line-height: .95; text-transform: uppercase; letter-spacing: -.01em; }
+  .en-title { position: absolute; left: var(--side); top: 482px; font-size: 30px; color: rgba(255,255,255,.78); }
+
+  .tool { position: absolute; left: 476px; top: 512px; width: 530px; transform: rotate(-8deg);
+    filter: drop-shadow(-30px 40px 34px rgba(60,0,4,.45)); }
+
+  .base { position: absolute; left: 0; right: 0; bottom: 0; height: 400px; background: var(--graphite); }
+  .lead { position: absolute; left: var(--side); top: 596px; width: 390px;
+    font-size: 40px; line-height: 1.12; font-weight: 600; }
+  .lead small { display: block; margin-top: 18px; font-family: 'Plex Mono', monospace; font-weight: 400;
+    font-size: 22px; line-height: 1.4; letter-spacing: 0; color: rgba(255,255,255,.8); }
+
+  .services { position: absolute; left: var(--side); right: var(--side); top: 996px; display: grid;
+    grid-template-columns: repeat(3, 1fr); gap: 0 34px; }
+  .services div { border-top: 2px solid rgba(255,255,255,.22); padding-top: 18px; }
+  .services b { display: block; font-family: 'Plex Mono', monospace; font-weight: 500; font-size: 20px; color: var(--red); }
+  .services span { display: block; margin-top: 8px; font-family: 'Barlow Condensed'; font-weight: 600;
+    font-size: 36px; line-height: 1.02; text-transform: uppercase; }
+  .services em { display: block; margin-top: 6px; font-style: normal; font-family: 'Plex Mono', monospace;
+    font-size: 19px; color: rgba(255,255,255,.55); }
+
+  .foot { position: absolute; left: var(--side); right: var(--side); bottom: 64px; display: flex;
+    align-items: flex-end; justify-content: space-between; }
+  .foot img { height: 84px; display: block; }
+  .foot .tel { font-size: 21px; color: rgba(255,255,255,.85); text-align: right; line-height: 1.5; }
+  .foot .tel strong { font-family: 'Barlow Condensed'; font-weight: 700; font-size: 40px; letter-spacing: .01em; color: #fff; display: block; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="kicker mono"><i></i>Assistenza tecnica · Caravaggio (BG)</div>
+  <h1 class="cond">La reggiatrice si è fermata?</h1>
+  <div class="en-title mono">Strapping tool down?</div>
+
+  <div class="lead">Ripariamo reggiatrici di <u style="text-decoration-thickness:4px;text-underline-offset:8px">ogni marca</u> nel nostro stabilimento.
+    <small>We repair strapping tools of any brand at our facility.</small></div>
+
+  <div class="base"></div>
+  <img class="tool" src="../../../assets/images/reggiatrice-pneumatica-acciaio-fp-19s-25s-32s.png" alt="">
+
+  <div class="services">
+    <div><b>01</b><span>Riparazione e manutenzione</span><em>Repair &amp; maintenance</em></div>
+    <div><b>02</b><span>Ricambi originali</span><em>Original spare parts</em></div>
+    <div><b>03</b><span>Formazione del personale</span><em>Staff training</em></div>
+  </div>
+
+  <div class="foot">
+    <img src="../../../assets/images/fp-logo-white-text.png" alt="Fratelli Pozzi">
+    <div class="tel mono">Chiamaci / Call us<strong>+39 0363 350380</strong></div>
+  </div>
+</div>
+</body>
+</html>

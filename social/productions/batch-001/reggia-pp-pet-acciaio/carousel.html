@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Carosello — PP, PET o acciaio?</title>
+<link rel="stylesheet" href="../../../assets/base.css">
+<style>
+  /* Panoramic composition: 5 slides x 1080 = 5400 x 1350, cut into slides by tools/render.js */
+  .pano { position: relative; width: 5400px; height: 1350px; background: var(--steel); overflow: hidden; }
+  .straps { position: absolute; inset: 0; }
+  .s { position: absolute; top: 0; width: 1080px; height: 1350px; }
+  .s1 { left: 0; } .s2 { left: 1080px; } .s3 { left: 2160px; } .s4 { left: 3240px; } .s5 { left: 4320px; }
+
+  .tag { position: absolute; left: var(--side); top: 96px; font-size: 22px; font-weight: 500; color: var(--mute);
+    text-transform: uppercase; display: flex; gap: 18px; align-items: center; }
+  .tag i { display: block; width: 44px; height: 4px; background: var(--red); }
+  .pager { position: absolute; right: var(--side); top: 96px; font-size: 22px; color: var(--mute); }
+
+  /* cover */
+  .cover-t { position: absolute; left: var(--side); top: 166px; font-weight: 800; font-size: 226px; line-height: .94;
+    text-transform: uppercase; letter-spacing: -.012em; color: var(--ink); }
+  .cover-t span { color: var(--red); }
+  .cover-sub { position: absolute; left: var(--side); top: 650px; width: 900px; font-size: 52px; line-height: 1.08; font-weight: 600; }
+  .cover-en { position: absolute; left: var(--side); top: 790px; font-size: 26px; color: var(--mute); }
+  .swipe { position: absolute; right: var(--side); top: 790px; font-size: 24px; color: var(--ink); font-weight: 500; }
+
+  /* material slides */
+  .code { position: absolute; left: 70px; top: 120px; font-weight: 800; font-size: 400px; line-height: .8;
+    letter-spacing: -.02em; color: var(--ink); }
+  .name { position: absolute; left: var(--side); top: 480px; font-weight: 700; font-size: 64px; text-transform: uppercase; line-height: 1; }
+  .name small { display: block; margin-top: 10px; font-family: 'Plex Mono'; font-weight: 400; font-size: 24px; color: var(--mute);
+    text-transform: none; letter-spacing: .02em; }
+  .body { position: absolute; left: var(--side); top: 620px; width: 860px; font-size: 46px; line-height: 1.14; font-weight: 600; }
+  .body small { display: block; margin-top: 18px; font-family: 'Plex Mono'; font-weight: 400; font-size: 24px; line-height: 1.45;
+    color: var(--mute); letter-spacing: 0; }
+  .use { position: absolute; left: var(--side); right: var(--side); top: 900px; border-top: 2px solid var(--line); padding-top: 18px;
+    display: flex; gap: 28px; align-items: baseline; }
+  .use b { font-family: 'Plex Mono'; font-weight: 500; font-size: 20px; color: var(--red); text-transform: uppercase; white-space: nowrap; }
+  .use span { font-family: 'Barlow Condensed'; font-weight: 600; font-size: 34px; text-transform: uppercase; line-height: 1.1; }
+  .use em { font-style: normal; font-family: 'Plex Mono'; font-size: 19px; color: var(--mute); display: block; text-transform: none; }
+
+  /* closing slide */
+  .end-t { position: absolute; left: var(--side); top: 170px; width: 880px; font-weight: 800; font-size: 118px; line-height: .9;
+    text-transform: uppercase; letter-spacing: -.01em; }
+  .end-t span { color: var(--red); }
+  .end-en { position: absolute; left: var(--side); top: 410px; font-size: 26px; color: var(--mute); }
+  .end-q { position: absolute; left: var(--side); top: 540px; width: 860px; font-size: 46px; line-height: 1.14; font-weight: 600; }
+  .end-q small { display: block; margin-top: 16px; font-family: 'Plex Mono'; font-weight: 400; font-size: 24px; color: var(--mute); }
+  .end-c { position: absolute; left: var(--side); top: 790px; font-family: 'Barlow Condensed'; font-weight: 700; font-size: 60px; line-height: 1.05; }
+  .end-c small { display: block; font-family: 'Plex Mono'; font-weight: 400; font-size: 24px; color: var(--mute); margin-top: 6px; }
+  .end-logo { position: absolute; right: var(--side); top: 760px; height: 150px; }
+</style>
+</head>
+<body data-slides="5">
+<div class="pano">
+
+  <!-- Three continuous straps: PP (black), PET (green), steel. One SVG across all 5 slides. -->
+  <svg class="straps" width="5400" height="1350" viewBox="0 0 5400 1350">
+    <defs>
+      <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/>
+      </linearGradient>
+      <filter id="sh" x="-5%" y="-20%" width="110%" height="160%">
+        <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#1B1E22" flood-opacity=".22"/>
+      </filter>
+      <!-- path geometry: come up from the bottom of slide 1, run straight through slides 2-4, dive out at slide 5 -->
+      <path id="pPP"  d="M 560 1460 C 560 1210, 700 1076, 1000 1076 L 4560 1076 C 4800 1076, 4880 1180, 4900 1460"/>
+      <path id="pPET" d="M 660 1460 C 660 1260, 780 1146, 1000 1146 L 4560 1146 C 4740 1146, 4800 1240, 4810 1460"/>
+      <path id="pACC" d="M 760 1460 C 760 1300, 860 1216, 1000 1216 L 4560 1216 C 4680 1216, 4720 1290, 4720 1460"/>
+    </defs>
+
+    <g filter="url(#sh)" fill="none">
+      <!-- steel -->
+      <use href="#pACC" stroke="#7F8891" stroke-width="48"/>
+      <use href="#pACC" stroke="#AEB6BE" stroke-width="40"/>
+      <use href="#pACC" stroke="#D3D9DE" stroke-width="16"/>
+      <use href="#pACC" stroke="#F4F6F8" stroke-width="3" opacity=".9"/>
+      <!-- PET -->
+      <use href="#pPET" stroke="#0F6142" stroke-width="48"/>
+      <use href="#pPET" stroke="#17845A" stroke-width="40"/>
+      <use href="#pPET" stroke="#FFFFFF" stroke-width="30" stroke-dasharray="2 8" opacity=".16"/>
+      <use href="#pPET" stroke="#3FAE80" stroke-width="6" opacity=".5"/>
+      <!-- PP -->
+      <use href="#pPP" stroke="#121417" stroke-width="48"/>
+      <use href="#pPP" stroke="#2A2E33" stroke-width="40"/>
+      <use href="#pPP" stroke="#FFFFFF" stroke-width="30" stroke-dasharray="2 8" opacity=".08"/>
+      <use href="#pPP" stroke="#4A5058" stroke-width="5" opacity=".6"/>
+    </g>
+
+    <!-- labels riding on each strap, one per material slide -->
+    <g font-family="Plex Mono" font-size="20" font-weight="500" letter-spacing="2">
+      <text x="1176" y="1083" fill="#FFFFFF">PP · POLIPROPILENE</text>
+      <text x="2256" y="1153" fill="#FFFFFF">PET · POLIESTERE</text>
+      <text x="3336" y="1223" fill="#1B1E22">ACCIAIO · STEEL</text>
+    </g>
+  </svg>
+
+  <!-- 1 · cover -->
+  <section class="s s1">
+    <div class="tag mono"><i></i>Guida rapida / Quick guide</div>
+    <h1 class="cover-t cond">PP, PET<br>o <span>acciaio?</span></h1>
+    <p class="cover-sub">Quale reggia scegliere per il tuo carico.</p>
+    <p class="cover-en mono">PP, PET or steel? Which strap for your load.</p>
+    <p class="swipe mono">Scorri →</p>
+  </section>
+
+  <!-- 2 · PP -->
+  <section class="s s2">
+    <div class="pager mono">02/05</div>
+    <div class="code cond">PP</div>
+    <h2 class="name cond">Polipropilene<small>Polypropylene</small></h2>
+    <p class="body">Leggera ed economica, per colli e carichi leggeri. 100% riciclabile.
+      <small>Light and economical, for light packages and loads. 100% recyclable.</small></p>
+    <div class="use"><b>Si usa con</b><span>Tendireggia manuali · reggiatrici a batteria<em>Manual tensioners · battery tools</em></span></div>
+  </section>
+
+  <!-- 3 · PET -->
+  <section class="s s3">
+    <div class="pager mono">03/05</div>
+    <div class="code cond" style="color: var(--pet)">PET</div>
+    <h2 class="name cond">Poliestere<small>Polyester</small></h2>
+    <p class="body">Resistenze molto più alte: spesso è l’alternativa all’acciaio.
+      <small>Much higher strength: often the alternative to steel.</small></p>
+    <div class="use"><b>Si usa con</b><span>Reggiatrici a batteria · reggiatrici pneumatiche<em>Battery tools · pneumatic tools</em></span></div>
+  </section>
+
+  <!-- 4 · steel -->
+  <section class="s s4">
+    <div class="pager mono">04/05</div>
+    <div class="code cond" style="font-size: 330px; top: 150px; color: #7F8891">ACCIAIO</div>
+    <h2 class="name cond">Reggia in acciaio<small>Steel strap</small></h2>
+    <p class="body">La scelta per i carichi più pesanti e per i materiali con spigoli vivi.
+      <small>For the heaviest loads and for materials with sharp edges.</small></p>
+    <div class="use"><b>Si usa con</b><span>Reggiatrici pneumatiche per acciaio · sigilli overlap<em>Pneumatic steel tools · overlap seals</em></span></div>
+  </section>
+
+  <!-- 5 · close -->
+  <section class="s s5">
+    <div class="pager mono">05/05</div>
+    <h2 class="end-t cond">Anche con il tuo <span>colore</span> e marchio.</h2>
+    <p class="end-en mono">Plastic strap in your colour and logo, on request.</p>
+    <p class="end-q">Non sai quale scegliere?<br>Ti consigliamo noi.
+      <small>Not sure which one? We’ll advise you.</small></p>
+    <p class="end-c">+39 0363 350380<small>fllipozzi.it</small></p>
+    <img class="end-logo" src="../../../assets/images/fp-logo-dark-text.png" alt="Fratelli Pozzi">
+  </section>
+</div>
+</body>
+</html>

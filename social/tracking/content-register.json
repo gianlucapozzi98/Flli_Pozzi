@@ -1,0 +1,63 @@
+{
+  "client": "Fratelli Pozzi (Flli Pozzi srl)",
+  "instagram": "@flli.pozzi.srl",
+  "notes": "Progetto interno: niente numerazione ufficiale e niente pacchetto annuale da 48 post. Gli ID sono solo riferimenti di lavoro.",
+  "items": [
+    {
+      "id": "B001-assistenza",
+      "official_number": null,
+      "title": "La reggiatrice si è fermata? — Assistenza su ogni marca",
+      "type": "single",
+      "slides": 1,
+      "batch": "batch-001",
+      "production_date": "2026-12-13",
+      "status": "In attesa di approvazione",
+      "publication_date": null,
+      "suggested_order": 1,
+      "category": "Servizi / fiducia",
+      "notes": "Fondo rosso pieno. Foto prodotto FP 19S-25S-32S dal sito."
+    },
+    {
+      "id": "B001-reggia",
+      "official_number": null,
+      "title": "PP, PET o acciaio? Guida rapida alla scelta della reggia",
+      "type": "carousel",
+      "slides": 5,
+      "batch": "batch-001",
+      "production_date": "2026-12-13",
+      "status": "In attesa di approvazione",
+      "publication_date": null,
+      "suggested_order": 2,
+      "category": "Educativo / prodotto",
+      "notes": "Panoramico, nastri continui tra le slide. Testi dal catalogo del sito."
+    },
+    {
+      "id": "B001-natale",
+      "official_number": null,
+      "title": "Buon Natale",
+      "type": "single",
+      "slides": 1,
+      "batch": "batch-001",
+      "production_date": "2026-12-13",
+      "status": "In attesa di approvazione",
+      "publication_date": null,
+      "suggested_order": 3,
+      "category": "Stagionale / emozionale",
+      "notes": "Reggia rossa come nastro regalo, sigillo come fiocco. Da pubblicare prima del 25 dicembre."
+    },
+    {
+      "id": "B001-80anni",
+      "official_number": null,
+      "title": "Verso gli 80 anni — 1947, 1949, oggi, 2027",
+      "type": "carousel",
+      "slides": 5,
+      "batch": "batch-001",
+      "production_date": "2026-12-13",
+      "status": "In attesa di approvazione",
+      "publication_date": null,
+      "suggested_order": 4,
+      "category": "Storia / brand",
+      "notes": "Panoramico, linea del tempo continua. Foto storica di Parma 1949 e stabilimento di Caravaggio. Ideale per aprire il 2027."
+    }
+  ]
+}
