@@ -10,7 +10,8 @@ Progetto interno, solo grafiche (niente didascalie), testi in italiano + inglese
 | 3 | Buon Natale | Singolo | `productions/batch-001/natale/` |
 | 4 | Verso gli 80 anni | Carosello, 5 slide | `productions/batch-001/verso-80-anni/` |
 
-Anteprima del feed: `productions/batch-001/feed-preview.png`. Il PDF non è stato richiesto.
+Anteprima del feed: `productions/batch-001/feed-preview.png`.
+PDF di presentazione (16:9, 10 pagine, da mostrare su tablet): `productions/batch-001/Flli_Pozzi.pdf`, sorgente `presentation.html`, esportato con `tools/render-pdf.js`.
 `panorama.png` è la composizione intera del carosello, utile solo per i controlli: non va pubblicata.
 
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
