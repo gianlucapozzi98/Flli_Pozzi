@@ -16,6 +16,29 @@ PDF di presentazione (16:9, 10 pagine, da mostrare su tablet): `productions/batc
 
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
+## Batch 002 — 15 dicembre 2026
+Ispirato ai due feed di riferimento inviati: foto in bianco e nero, un solo rosso, materiali da vicino, testata con linea sottile, etichette [01], numeri alti e condensati, domanda e risposta su blocco rosso, cerchio rosso sopra la foto.
+Solo grafiche, testi italiano + inglese, nessuna numerazione ufficiale. 4 singoli + 4 caroselli (23 slide).
+
+| Ordine suggerito | Contenuto | Formato | Cartella |
+|---|---|---|---|
+| 1 | Acciaio — Reggia e sigillo | Singolo | `productions/batch-002/01-acciaio/` |
+| 2 | Glossario: 08 termini | Carosello, 6 slide | `productions/batch-002/02-glossario/` |
+| 3 | PET — 1500 kg | Singolo | `productions/batch-002/03-pet/` |
+| 4 | Dove lavora la nostra reggia | Carosello, 6 slide | `productions/batch-002/04-settori/` |
+| 5 | Ci chiedete: tendireggia manuale | Singolo | `productions/batch-002/05-domanda/` |
+| 6 | In fiera | Carosello, 5 slide | `productions/batch-002/06-fiere/` |
+| 7 | BEST | Singolo | `productions/batch-002/07-best/` |
+| 8 | Carrelli porta reggia | Carosello, 6 slide | `productions/batch-002/08-carrelli/` |
+
+PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (18 pagine). Anteprima del feed: `productions/batch-002/feed-preview.png`.
+Stato: tutti in attesa di approvazione, nessuno pubblicato.
+
+Da verificare con l'azienda: alcune foto dei materiali usate sul sito (reggia su bancale, bancali reggiati, carrello con cassette) sembrano immagini illustrative più che foto reali. Prima di pubblicare conviene confermare che si possono usare, o sostituirle con foto scattate in azienda.
+
+### Temi trattati nel batch 002
+Acciaio come materiale; glossario; resistenza della reggia PET; settori; FAQ sul tendireggia manuale; fiere; BEST; carrelli porta reggia.
+
 ### Temi già trattati (da non ripetere a breve)
 Assistenza su ogni marca; scelta tra reggia PP/PET/acciaio; auguri di Natale; storia 1947–2027 con la foto di Parma 1949.
 

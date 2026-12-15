@@ -1,0 +1,11 @@
+/* Batch 002 — "Officina · Edizione Materia": desaturated photography, one red accent,
+   wide negative space, thin header rule, bracket labels, tall condensed numerals. */
+:root { --off: #F4F3F1; --off-2: #E9E7E3; }
+.hdr { position: absolute; left: var(--side); right: var(--side); top: 72px; display: flex; align-items: center; gap: 22px;
+  font-family: 'Plex Mono'; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); z-index: 5; }
+.hdr::after { content: ''; order: 2; flex: 1; height: 1.5px; background: currentColor; opacity: .55; }
+.hdr .r { order: 3; }
+.hdr.light { color: #fff; }
+.br { font-family: 'Plex Mono'; font-weight: 500; color: var(--red); letter-spacing: .04em; }
+.photo { position: absolute; object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(1.02); }
+.en { font-family: 'Plex Mono'; color: var(--mute); letter-spacing: .01em; }
