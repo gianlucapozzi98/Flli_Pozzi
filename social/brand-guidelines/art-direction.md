@@ -34,7 +34,7 @@ Italiano in primo piano, inglese sotto in Plex Mono, più piccolo e grigio.
 - Anteprima del feed: `node social/tools/render-feed.js social/productions/<batch>/feed-preview.html`
 
 ## Evoluzione dal batch 002: "Materia"
-Ispirata ai feed di riferimento (marzo/cantiere in B/N con accento arancione; caffè con testate e numeri condensati), adattata a Fratelli Pozzi:
+Ispirata ai feed di riferimento (impresa di ristrutturazioni in B/N con accento arancione; caffetteria con testate e numeri condensati), adattata a Fratelli Pozzi:
 - Foto sempre in bianco e nero (`grayscale` + contrasto); il rosso `#E30613` è l'unico accento. I prodotti scontornati restano a colori.
 - Fondi: bianco caldo `#F4F3F1`, acciaio `#EDEFF2`, grafite; rosso pieno solo per i post "Ci chiedete".
 - Testata: "FLLI POZZI" in Plex Mono + linea sottile + etichetta a destra. Sulle copertine dei caroselli nessuna etichetta a destra (c'è l'icona del carosello).
