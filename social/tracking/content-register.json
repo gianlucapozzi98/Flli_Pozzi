@@ -104,7 +104,7 @@
     {
       "id": "B002-settori",
       "official_number": null,
-      "title": "Dove lavora la nostra reggia (4 settori)",
+      "title": "Dove lavorano i nostri tendireggia (4 settori)",
       "type": "carousel",
       "slides": 6,
       "batch": "batch-002",
@@ -113,12 +113,12 @@
       "publication_date": null,
       "suggested_order": 4,
       "category": "Clienti / settori",
-      "notes": "Settori dal sito. Banda foto continua tra le slide 2–5."
+      "notes": "Rev. 16/12: titolo sui tendireggia, slide 2 \"Ortofrutticolo e industriale\". In copertina, in via provvisoria, foto prodotto dei tendireggia del sito (BEST, CP2000, GTXtreme, FP 19S): richieste foto di repertorio con tendireggia in azione, non trovate su Unsplash. Da sostituire con foto fornite dal cliente o scattate in azienda. Banda foto continua tra le slide 2–5."
     },
     {
       "id": "B002-domanda",
       "official_number": null,
-      "title": "Ci chiedete: che reggia con il tendireggia manuale?",
+      "title": "Ci chiedete: che reggia con un nostro tendireggia manuale?",
       "type": "single",
       "slides": 1,
       "batch": "batch-002",
@@ -127,7 +127,7 @@
       "publication_date": null,
       "suggested_order": 5,
       "category": "Domande frequenti",
-      "notes": "Risposta dalle FAQ del sito. Primo di una possibile serie 'Ci chiedete'."
+      "notes": "Rev. 16/12: titolo e risposta indicati dal cliente (reggia PP 13–16 mm, sigilli bulinati lucidi o zincati)."
     },
     {
       "id": "B002-fiere",
@@ -141,7 +141,7 @@
       "publication_date": null,
       "suggested_order": 6,
       "category": "Fiere / reputazione",
-      "notes": "Foto Ipack-Ima 2025 e 2022 e quadri in ufficio. Elenco fiere dalla pagina Eventi. La foto 2022 mostra una persona riconoscibile: già pubblicata sul sito."
+      "notes": "Rev. 16/12: slide 3 titolo \"Ipack-Ima 2022\"; slide 5 \"Una storia lunga ottant’anni\", etichetta [ 1947 → 2027 ], senza testo sotto. Foto Ipack-Ima 2025 e 2022 e quadri in ufficio. Elenco fiere dalla pagina Eventi. La foto 2022 mostra una persona riconoscibile: già pubblicata sul sito."
     },
     {
       "id": "B002-best",
@@ -155,7 +155,7 @@
       "publication_date": null,
       "suggested_order": 7,
       "category": "Prodotto",
-      "notes": "Specifiche dal catalogo."
+      "notes": "Specifiche dal catalogo. Grafica approvata dal cliente nel contenuto; le foto saranno sostituite con nuove foto fornite dal cliente."
     },
     {
       "id": "B002-carrelli",
@@ -169,7 +169,7 @@
       "publication_date": null,
       "suggested_order": 8,
       "category": "Prodotto",
-      "notes": "Linea di pavimento continua. Specifiche dal catalogo."
+      "notes": "Rev. 16/12: copertina \"Carrelli porta reggia — PP, PET e acciaio\"; FP 15 dischi forati per tre misure (Ø 200–405 mm); FP 93 solo poliestere (PET 9–32 mm, Ø 395/405); GM 15 Ø 395/405 mm. Linea di pavimento continua."
     }
   ]
 }
