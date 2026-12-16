@@ -17,7 +17,7 @@ PDF di presentazione (16:9, 10 pagine, da mostrare su tablet): `productions/batc
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
 Revisione 16 dicembre 2026, su indicazione del cliente:
-- 04 settori: titolo "Dove lavorano i nostri tendireggia"; slide 2 "Ortofrutticolo e industriale". In copertina ci sono per ora le foto prodotto dei tendireggia (BEST, CP2000, GTXtreme, FP 19S), perché su Unsplash non ci sono foto di repertorio di tendireggia in azione. Da sostituire con foto del cliente.
+- 04 settori: titolo "Dove lavorano i nostri tendireggia"; slide 2 "Ortofrutticolo e industriale". In copertina 4 foto stock Unsplash dei settori (ortofrutta, coils d’acciaio, magazzino, imballaggi), scelte dal cliente al posto del 3D; crediti in `assets/images/stock/CREDITS.md`. Su Unsplash non esistono foto di tendireggia in azione: restano da scattare.
 - 05 domanda: "Che reggia si usa con un nostro tendireggia manuale?" → "Reggia in PP, da 13 a 16 mm, con sigilli bulinati lucidi o zincati."
 - 06 fiere: slide 3 "Ipack-Ima 2022"; slide 5 "Una storia lunga ottant’anni" con [ 1947 → 2027 ], frasi sotto rimosse.
 - 07 BEST: va bene; il cliente fornirà nuove foto.
@@ -42,7 +42,7 @@ PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (18 pagine). Anteprima del
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
 Revisione 16 dicembre 2026, su indicazione del cliente:
-- 04 settori: titolo "Dove lavorano i nostri tendireggia"; slide 2 "Ortofrutticolo e industriale". In copertina ci sono per ora le foto prodotto dei tendireggia (BEST, CP2000, GTXtreme, FP 19S), perché su Unsplash non ci sono foto di repertorio di tendireggia in azione. Da sostituire con foto del cliente.
+- 04 settori: titolo "Dove lavorano i nostri tendireggia"; slide 2 "Ortofrutticolo e industriale". In copertina 4 foto stock Unsplash dei settori (ortofrutta, coils d’acciaio, magazzino, imballaggi), scelte dal cliente al posto del 3D; crediti in `assets/images/stock/CREDITS.md`. Su Unsplash non esistono foto di tendireggia in azione: restano da scattare.
 - 05 domanda: "Che reggia si usa con un nostro tendireggia manuale?" → "Reggia in PP, da 13 a 16 mm, con sigilli bulinati lucidi o zincati."
 - 06 fiere: slide 3 "Ipack-Ima 2022"; slide 5 "Una storia lunga ottant’anni" con [ 1947 → 2027 ], frasi sotto rimosse.
 - 07 BEST: va bene; il cliente fornirà nuove foto.
@@ -62,7 +62,7 @@ carrelli porta reggia; settori serviti (ortofrutta, siderurgia, logistica); regg
 fiere (Ipack-Ima 2025); sistema qualità ISO 9001; avvicinamento agli 80 anni nel 2027.
 
 ### Foto da scattare (per sostituire le immagini illustrative)
-- Tendireggia in azione: 4 foto verticali (manuale su cassette di frutta, manuale su bancale, a batteria, pneumatica su acciaio) per la copertina del carosello settori
+- Tendireggia in azione: 4 foto verticali (manuale su cassette di frutta, manuale su bancale, a batteria, pneumatica su acciaio), per sostituire le foto stock della copertina del carosello settori
 - Nuove foto del BEST per il post singolo
 - Officina assistenza: banco con una reggiatrice aperta, mani al lavoro (verticale 4:5, luce naturale)
 - Assemblaggio dei tendireggia a Caravaggio: dettagli di componenti e marcatura (macro)
