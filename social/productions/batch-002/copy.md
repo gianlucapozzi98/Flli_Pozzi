@@ -1,6 +1,6 @@
 # Batch 002 — Proposte di copy
 
-Due proposte per ogni contenuto. In ogni didascalia prima l’inglese, poi l’italiano, poi gli hashtag.
+Due proposte per ogni contenuto. Ogni proposta è un’unica didascalia da incollare così com’è: prima l’inglese, poi l’italiano, poi gli hashtag.
 Stato: in attesa di approvazione.
 
 ## 01 · Post singolo — Acciaio — Reggiatura: il nostro mestiere

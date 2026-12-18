@@ -92,8 +92,10 @@ figcaption { margin-top: 10px; font-family: 'Plex Mono'; font-size: 18px; color:
 .cp figure img { height: 860px; }
 .props { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; padding-top: 4px; }
 .pr h3 { font-family: 'Barlow Condensed'; font-weight: 700; font-size: 40px; text-transform: uppercase; color: #fff; border-bottom: 2px solid #1B1E22; padding-bottom: 10px; }
-.pr .lg { margin-top: 22px; font-family: 'Plex Mono'; font-size: 17px; font-weight: 500; letter-spacing: .08em; color: #fff; }
-.pr p { margin-top: 6px; font-family: 'Barlow'; font-size: 23px; line-height: 1.42; color: #111; }
+.pr .lg { margin-top: 14px; font-family: 'Plex Mono'; font-size: 16px; font-weight: 500; letter-spacing: .02em; color: #fff; }
+.pr .cap { margin-top: 22px; border-left: 3px solid #1B1E22; padding-left: 22px; }
+.pr p { font-family: 'Barlow'; font-size: 23px; line-height: 1.42; color: #111; }
+.pr p + p { margin-top: 1.42em; }
 .pr .tg { margin-top: 22px; font-family: 'Plex Mono'; font-size: 16px; line-height: 1.6; color: #22262B; }
 .note { position: absolute; left: 80px; bottom: 28px; font-family: 'Plex Mono'; font-size: 16px; color: #22262B; }
 .feed { align-items: flex-start; }
@@ -125,9 +127,9 @@ def copy_block(p):
     cols = []
     for i, c in enumerate(p["copy"]):
         cols.append(f'<div class="pr"><h3>Proposta {"AB"[i]}</h3>'
-                    f'<div class="lg">EN · ENGLISH</div><p>{escape(c["en"])}</p>'
-                    f'<div class="lg">IT · ITALIANO</div><p>{escape(c["it"])}</p>'
-                    f'<div class="tg">{escape(c["tags"])}</div></div>')
+                    f'<div class="lg">Didascalia unica: inglese, poi italiano</div>'
+                    f'<div class="cap"><p>{escape(c["en"])}</p><p>{escape(c["it"])}</p>'
+                    f'<div class="tg">{escape(c["tags"])}</div></div></div>')
     return f'<div class="props">{"".join(cols)}</div>'
 
 
@@ -137,7 +139,7 @@ def pages():
   <div class="ct"><p class="mono k">Instagram · @flli.pozzi.srl</p>
     <h1 class="cond">Fratelli Pozzi<br><span>Contenuti Instagram</span></h1>
     <p class="d">Batch 002 · dicembre 2026</p>
-    <p class="mono dd">3 post singoli · 4 caroselli (22 slide) · grafiche italiano + inglese<br>Per ogni contenuto: la grafica, poi 2 proposte di copy (prima inglese, poi italiano) con gli hashtag.</p></div>
+    <p class="mono dd">3 post singoli · 4 caroselli (22 slide) · grafiche italiano + inglese<br>Per ogni contenuto: la grafica, poi 2 proposte di copy. Ogni copy è un’unica didascalia: prima inglese, poi italiano, poi gli hashtag.</p></div>
   <div class="strap"></div></section>''']
     for p in POSTS:
         f = p["folder"]
@@ -170,7 +172,7 @@ def build_html():
 
 def build_md():
     lines = ["# Batch 002 — Proposte di copy", "",
-             "Due proposte per ogni contenuto. In ogni didascalia prima l’inglese, poi l’italiano, poi gli hashtag.",
+             "Due proposte per ogni contenuto. Ogni proposta è un’unica didascalia da incollare così com’è: prima l’inglese, poi l’italiano, poi gli hashtag.",
              "Stato: in attesa di approvazione.", ""]
     for p in POSTS:
         kind = "Post singolo" if p["kind"] == "single" else f"Carosello, {p['slides']} slide"
