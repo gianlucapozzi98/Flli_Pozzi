@@ -16,29 +16,24 @@ PDF di presentazione (16:9, 10 pagine, da mostrare su tablet): `productions/batc
 
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
-Revisione 16 dicembre 2026, su indicazione del cliente:
-- 04 settori: titolo "Dove lavorano i nostri tendireggia"; slide 2 "Ortofrutticolo e industriale". In copertina 4 foto stock Unsplash dei settori (ortofrutta, coils d’acciaio, magazzino, imballaggi), scelte dal cliente al posto del 3D; crediti in `assets/images/stock/CREDITS.md`. Su Unsplash non esistono foto di tendireggia in azione: restano da scattare.
-- 05 domanda: "Che reggia si usa con un nostro tendireggia manuale?" → "Reggia in PP, da 13 a 16 mm, con sigilli bulinati lucidi o zincati."
-- 06 fiere: slide 3 "Ipack-Ima 2022"; slide 5 "Una storia lunga ottant’anni" con [ 1947 → 2027 ], frasi sotto rimosse.
-- 07 BEST: va bene; il cliente fornirà nuove foto.
-- 08 carrelli: copertina con "PP, PET e acciaio"; FP 15 dischi forati per tre misure; FP 93 carrello per poliestere; GM 15 Ø 395/405 mm.
-
 ## Batch 002 — 15 dicembre 2026
 Ispirato ai due feed di riferimento inviati: foto in bianco e nero, un solo rosso, materiali da vicino, testata con linea sottile, etichette [01], numeri alti e condensati, domanda e risposta su blocco rosso, cerchio rosso sopra la foto.
-Solo grafiche, testi italiano + inglese, nessuna numerazione ufficiale. 4 singoli + 4 caroselli (23 slide).
+Solo grafiche, testi italiano + inglese, nessuna numerazione ufficiale. 3 singoli + 4 caroselli (22 slide) dopo le revisioni del cliente.
 
 | Ordine suggerito | Contenuto | Formato | Cartella |
 |---|---|---|---|
 | 1 | Acciaio — Reggia e sigillo | Singolo | `productions/batch-002/01-acciaio/` |
-| 2 | Glossario: 08 termini | Carosello, 6 slide | `productions/batch-002/02-glossario/` |
-| 3 | PET — 1500 kg | Singolo | `productions/batch-002/03-pet/` |
-| 4 | Dove lavorano i nostri tendireggia | Carosello, 6 slide | `productions/batch-002/04-settori/` |
-| 5 | Ci chiedete: tendireggia manuale | Singolo | `productions/batch-002/05-domanda/` |
-| 6 | In fiera | Carosello, 5 slide | `productions/batch-002/06-fiere/` |
-| 7 | BEST | Singolo | `productions/batch-002/07-best/` |
-| 8 | Carrelli porta reggia | Carosello, 6 slide | `productions/batch-002/08-carrelli/` |
+| 2 | Reggiatura: il nostro mestiere (glossario) | Carosello, 6 slide | `productions/batch-002/02-glossario/` |
+| 3 | Dove lavorano i nostri tendireggia | Carosello, 5 slide | `productions/batch-002/04-settori/` |
+| 4 | Ci chiedete: tendireggia manuale | Singolo | `productions/batch-002/05-domanda/` |
+| 5 | In fiera | Carosello, 5 slide | `productions/batch-002/06-fiere/` |
+| 6 | BEST | Singolo | `productions/batch-002/07-best/` |
+| 7 | Carrelli porta reggia | Carosello, 6 slide | `productions/batch-002/08-carrelli/` |
 
-PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (18 pagine). Anteprima del feed: `productions/batch-002/feed-preview.png`.
+Il post singolo "PET — 1500 kg" è stato tolto su richiesta del cliente (18/12). I nomi delle cartelle mantengono la numerazione originale.
+Attenzione: ora il batch ha 3 singoli e 4 caroselli (la regola standard prevede caroselli non più numerosi dei singoli).
+
+PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (17 pagine). Anteprima del feed: `productions/batch-002/feed-preview.png`.
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
 Revisione 16 dicembre 2026, su indicazione del cliente:
@@ -47,6 +42,12 @@ Revisione 16 dicembre 2026, su indicazione del cliente:
 - 06 fiere: slide 3 "Ipack-Ima 2022"; slide 5 "Una storia lunga ottant’anni" con [ 1947 → 2027 ], frasi sotto rimosse.
 - 07 BEST: va bene; il cliente fornirà nuove foto.
 - 08 carrelli: copertina con "PP, PET e acciaio"; FP 15 dischi forati per tre misure; FP 93 carrello per poliestere; GM 15 Ø 395/405 mm.
+
+Revisione 18 dicembre 2026:
+- 02 glossario: copertina "Reggiatura: il nostro mestiere"; slide 3 solo Overlap (sigillo lucido o zincato per reggia in acciaio); slide 4 tendireggia manuale, pneumatico o a batteria e saldatura a vibrazione senza sigillo.
+- 03 PET: post tolto.
+- 04 settori: tolta la slide "Distributori di imballaggio" (5 slide, 3 foto in copertina).
+- 06 fiere: slide 4 "Alcune delle nostre fiere".
 
 Da verificare con l'azienda: alcune foto dei materiali usate sul sito (reggia su bancale, bancali reggiati, carrello con cassette) sembrano immagini illustrative più che foto reali. Prima di pubblicare conviene confermare che si possono usare, o sostituirle con foto scattate in azienda.
 

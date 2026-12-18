@@ -76,7 +76,7 @@
     {
       "id": "B002-glossario",
       "official_number": null,
-      "title": "Glossario: 08 termini della reggiatura",
+      "title": "Reggiatura: il nostro mestiere (glossario, 7 termini)",
       "type": "carousel",
       "slides": 6,
       "batch": "batch-002",
@@ -85,7 +85,7 @@
       "publication_date": null,
       "suggested_order": 2,
       "category": "Educativo",
-      "notes": "Definizioni basate sulle schede del catalogo. Linea di testata continua."
+      "notes": "Rev. 18/12: copertina \"Reggiatura: il nostro mestiere\"; tolto \"Bulinato\"; Overlap = sigillo lucido o zincato per reggia in acciaio (con disegno); Tendireggia manuale, pneumatico o a batteria; Saldatura a vibrazione = sistema delle reggiatrici a batteria, senza sigillo. Linea di testata continua."
     },
     {
       "id": "B002-pet",
@@ -95,25 +95,25 @@
       "slides": 1,
       "batch": "batch-002",
       "production_date": "2026-12-15",
-      "status": "In attesa di approvazione",
+      "status": "Rimosso su richiesta del cliente",
       "publication_date": null,
-      "suggested_order": 3,
+      "suggested_order": null,
       "category": "Materiali / tecnico",
-      "notes": "Dati dal catalogo: PET 16–32 mm, 490–1500 kg."
+      "notes": "Rimosso dal batch il 18/12 su richiesta del cliente. File eliminati (restano nella cronologia git)."
     },
     {
       "id": "B002-settori",
       "official_number": null,
-      "title": "Dove lavorano i nostri tendireggia (4 settori)",
+      "title": "Dove lavorano i nostri tendireggia (3 settori)",
       "type": "carousel",
-      "slides": 6,
+      "slides": 5,
       "batch": "batch-002",
       "production_date": "2026-12-15",
       "status": "In attesa di approvazione",
       "publication_date": null,
-      "suggested_order": 4,
+      "suggested_order": 3,
       "category": "Clienti / settori",
-      "notes": "Rev. 16/12: titolo \"Dove lavorano i nostri tendireggia\", slide 2 \"Ortofrutticolo e industriale\". Copertina con 4 foto stock Unsplash (licenza Unsplash, crediti in assets/images/stock/CREDITS.md): ortofrutta, coils d’acciaio, magazzino, imballaggi. Sono foto di repertorio, non dell’azienda né di clienti. Banda foto continua tra le slide 2–5."
+      "notes": "Rev. 16/12: titolo \"Dove lavorano i nostri tendireggia\", slide 2 \"Ortofrutticolo e industriale\". Copertina con 4 foto stock Unsplash (licenza Unsplash, crediti in assets/images/stock/CREDITS.md): ortofrutta, coils d’acciaio, magazzino, imballaggi. Sono foto di repertorio, non dell’azienda né di clienti. Banda foto continua tra le slide 2–5. Rev. 18/12: tolta la slide \"Distributori di imballaggio\" e la relativa foto in copertina (ora 3 settori)."
     },
     {
       "id": "B002-domanda",
@@ -125,7 +125,7 @@
       "production_date": "2026-12-15",
       "status": "In attesa di approvazione",
       "publication_date": null,
-      "suggested_order": 5,
+      "suggested_order": 4,
       "category": "Domande frequenti",
       "notes": "Rev. 16/12: titolo e risposta indicati dal cliente (reggia PP 13–16 mm, sigilli bulinati lucidi o zincati)."
     },
@@ -139,9 +139,9 @@
       "production_date": "2026-12-15",
       "status": "In attesa di approvazione",
       "publication_date": null,
-      "suggested_order": 6,
+      "suggested_order": 5,
       "category": "Fiere / reputazione",
-      "notes": "Rev. 16/12: slide 3 titolo \"Ipack-Ima 2022\"; slide 5 \"Una storia lunga ottant’anni\", etichetta [ 1947 → 2027 ], senza testo sotto. Foto Ipack-Ima 2025 e 2022 e quadri in ufficio. Elenco fiere dalla pagina Eventi. La foto 2022 mostra una persona riconoscibile: già pubblicata sul sito."
+      "notes": "Rev. 16/12: slide 3 titolo \"Ipack-Ima 2022\"; slide 5 \"Una storia lunga ottant’anni\", etichetta [ 1947 → 2027 ], senza testo sotto. Foto Ipack-Ima 2025 e 2022 e quadri in ufficio. Elenco fiere dalla pagina Eventi. La foto 2022 mostra una persona riconoscibile: già pubblicata sul sito. Rev. 18/12: slide 4 titolo \"Alcune delle nostre fiere\"."
     },
     {
       "id": "B002-best",
@@ -153,7 +153,7 @@
       "production_date": "2026-12-15",
       "status": "In attesa di approvazione",
       "publication_date": null,
-      "suggested_order": 7,
+      "suggested_order": 6,
       "category": "Prodotto",
       "notes": "Specifiche dal catalogo. Grafica approvata dal cliente nel contenuto; le foto saranno sostituite con nuove foto fornite dal cliente."
     },
@@ -167,7 +167,7 @@
       "production_date": "2026-12-15",
       "status": "In attesa di approvazione",
       "publication_date": null,
-      "suggested_order": 8,
+      "suggested_order": 7,
       "category": "Prodotto",
       "notes": "Rev. 16/12: copertina \"Carrelli porta reggia — PP, PET e acciaio\"; FP 15 dischi forati per tre misure (Ø 200–405 mm); FP 93 solo poliestere (PET 9–32 mm, Ø 395/405); GM 15 Ø 395/405 mm. Linea di pavimento continua."
     }

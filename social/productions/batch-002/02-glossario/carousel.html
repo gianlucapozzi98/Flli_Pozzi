@@ -9,6 +9,9 @@
   .brand { position: absolute; left: 96px; top: 72px; font-family: 'Plex Mono'; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; }
   .brand b { font-weight: 400; color: var(--mute); margin-left: 14px; }
   .pg { position: absolute; right: 96px; top: 104px; font-size: 18px; color: var(--mute); }
+  .lab0 { position: absolute; left: 96px; top: 250px; font-size: 22px; }
+  .cover-t { position: absolute; left: 90px; top: 300px; font-weight: 600; font-size: 172px; line-height: .9; text-transform: uppercase; letter-spacing: -.005em; }
+  .cover-t em { font-style: normal; color: var(--red); }
   .num { position: absolute; left: 80px; top: 250px; font-weight: 500; font-size: 640px; line-height: .78; letter-spacing: -.03em; }
   .ttl { position: absolute; left: 600px; top: 545px; font-weight: 600; font-size: 74px; line-height: .92; text-transform: uppercase; }
   .sub { position: absolute; left: 96px; right: 96px; top: 900px; font-size: 32px; font-weight: 600; line-height: 1.2; }
@@ -21,6 +24,8 @@
   .term h3 small { display: block; margin-top: 12px; font-size: 22px; font-weight: 400; text-transform: none; letter-spacing: .02em; }
   .term p { margin-top: 26px; width: 820px; font-size: 34px; line-height: 1.2; font-weight: 600; }
   .term p .en { display: block; margin-top: 10px; font-size: 21px; font-weight: 400; line-height: 1.45; }
+  .term p { text-wrap: pretty; }
+  .ov { position: absolute; left: 0; top: 780px; width: 1080px; height: 420px; }
   .q { position: absolute; left: 96px; top: 200px; font-weight: 600; font-size: 140px; line-height: .9; text-transform: uppercase; }
   .tel { position: absolute; left: 96px; top: 860px; font-weight: 700; font-size: 64px; }
   .tel small { display: block; font-size: 22px; font-weight: 400; margin-top: 6px; }
@@ -29,22 +34,30 @@
 <body data-slides="6"><div class="pano">
   <div class="brand">Flli Pozzi <b>Glossario / Glossary</b></div><div class="rule"></div>
   <section class="s" style="left:0">
-    <div class="num cond">08</div>
-    <div class="ttl cond">Termini<br>della<br>reggiatura</div>
+    <div class="lab0 br">[ glossario ]</div>
+    <h1 class="cover-t cond">Reggiatura:<br><em>il nostro<br>mestiere</em></h1>
     <p class="sub">Il glossario di chi lavora con l’imballaggio.<span class="en">Strapping terms, for packaging pros.</span></p>
     <p class="swipe mono">Scorri →</p>
   </section>
   <section class="s" style="left:1080px"><div class="pg mono">02/06</div><article class="term"><div class="n br">[ 01 ]</div><h3 class="cond">Reggia<small class="en">Strap</small></h3>
       <p>Nastro in polipropilene, poliestere o acciaio che tiene uniti colli, fasci e bancali.<span class="en">Polypropylene, polyester or steel band that holds packages, bundles and pallets together.</span></p></article><article class="term"><div class="n br">[ 02 ]</div><h3 class="cond">Sigillo<small class="en">Seal</small></h3>
       <p>Piastrina in acciaio che chiude la reggia dopo averla tesa.<span class="en">Steel clip that closes the strap once it has been tensioned.</span></p></article></section>
-  <section class="s" style="left:2160px"><div class="pg mono">03/06</div><article class="term"><div class="n br">[ 03 ]</div><h3 class="cond">Bulinato<small class="en">Embossed</small></h3>
-      <p>Sigillo con la superficie lavorata a rilievo, per reggia in plastica.<span class="en">Seal with a textured surface, for plastic strap.</span></p></article><article class="term"><div class="n br">[ 04 ]</div><h3 class="cond">Overlap<small class="en">Overlap seal</small></h3>
-      <p>Sigillo per reggia in acciaio: i due capi della reggia si sovrappongono al suo interno.<span class="en">Seal for steel strap: the two strap ends overlap inside it.</span></p></article></section>
-  <section class="s" style="left:3240px"><div class="pg mono">04/06</div><article class="term"><div class="n br">[ 05 ]</div><h3 class="cond">Tendireggia<small class="en">Manual tensioner</small></h3>
-      <p>Utensile manuale che tende la reggia prima di chiuderla con il sigillo.<span class="en">Hand tool that tensions the strap before it is closed with a seal.</span></p></article><article class="term"><div class="n br">[ 06 ]</div><h3 class="cond">Saldatura a vibrazione<small class="en">Vibration welding</small></h3>
-      <p>Il sistema delle reggiatrici a batteria: unisce la reggia in plastica senza sigillo.<span class="en">How battery tools join plastic strap, with no seal.</span></p></article></section>
-  <section class="s" style="left:4320px"><div class="pg mono">05/06</div><article class="term"><div class="n br">[ 07 ]</div><h3 class="cond">Monospira e matassata<small class="en">Ribbon & oscillated wound</small></h3>
-      <p>Due modi di avvolgere la reggia in acciaio: in spirale piana o a strati incrociati.<span class="en">Two ways to wind steel strap: a flat spiral or crossed layers.</span></p></article><article class="term"><div class="n br">[ 08 ]</div><h3 class="cond">Carrello porta reggia<small class="en">Strap dispenser</small></h3>
+  <section class="s" style="left:2160px"><div class="pg mono">03/06</div><article class="term"><div class="n br">[ 03 ]</div><h3 class="cond">Overlap<small class="en">Overlap seal</small></h3>
+      <p>Sigillo lucido o zincato per reggia in acciaio.<span class="en">Polished or galvanised seal for steel strap.</span></p></article>
+    <svg class="ov" viewBox="0 0 1080 420" aria-hidden="true">
+      <rect x="0" y="170" width="640" height="40" fill="#BFC3C8"/>
+      <rect x="440" y="214" width="640" height="40" fill="#9EA3A9"/>
+      <rect x="400" y="150" width="280" height="124" fill="none" stroke="#E30613" stroke-width="5"/>
+      <line x1="440" y1="214" x2="440" y2="254" stroke="#1B1E22" stroke-width="2" stroke-dasharray="6 6"/>
+      <line x1="640" y1="170" x2="640" y2="210" stroke="#1B1E22" stroke-width="2" stroke-dasharray="6 6"/>
+      <text x="400" y="122" font-family="Plex Mono" font-size="20" fill="#E30613">SIGILLO / SEAL</text>
+      <text x="96" y="330" font-family="Plex Mono" font-size="20" fill="#596169">REGGIA IN ACCIAIO / STEEL STRAP</text>
+    </svg></section>
+  <section class="s" style="left:3240px"><div class="pg mono">04/06</div><article class="term"><div class="n br">[ 04 ]</div><h3 class="cond">Tendireggia<small class="en">Strapping tool</small></h3>
+      <p>Utensile che tende la reggia: può essere manuale, pneumatico o a batteria.<span class="en">Tool that tensions the strap: manual, pneumatic or battery-powered.</span></p></article><article class="term" style="top:690px"><div class="n br">[ 05 ]</div><h3 class="cond">Saldatura a vibrazione<small class="en">Vibration welding</small></h3>
+      <p>Il sistema delle reggiatrici a batteria. Grazie alla vibrazione, la reggia si salda senza dover utilizzare il sigillo.<span class="en">The battery strapping tool system: vibration welds the strap, no seal needed.</span></p></article></section>
+  <section class="s" style="left:4320px"><div class="pg mono">05/06</div><article class="term"><div class="n br">[ 06 ]</div><h3 class="cond">Monospira e matassata<small class="en">Ribbon & oscillated wound</small></h3>
+      <p>Due modi di avvolgere la reggia in acciaio: in spirale piana o a strati incrociati.<span class="en">Two ways to wind steel strap: a flat spiral or crossed layers.</span></p></article><article class="term"><div class="n br">[ 07 ]</div><h3 class="cond">Carrello porta reggia<small class="en">Strap dispenser</small></h3>
       <p>Svolgitore su ruote che porta la bobina e la svolge dove si lavora.<span class="en">Wheeled dispenser that carries the coil and unwinds it where you work.</span></p></article></section>
   <section class="s" style="left:5400px"><div class="pg mono">06/06</div>
     <div class="q cond">Una parola<br>che non trovi<br>qui?</div>
