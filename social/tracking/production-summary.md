@@ -33,7 +33,7 @@ Solo grafiche, testi italiano + inglese, nessuna numerazione ufficiale. 3 singol
 Il post singolo "PET — 1500 kg" è stato tolto su richiesta del cliente (18/12). I nomi delle cartelle mantengono la numerazione originale.
 Attenzione: ora il batch ha 3 singoli e 4 caroselli (la regola standard prevede caroselli non più numerosi dei singoli).
 
-PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (17 pagine). Anteprima del feed: `productions/batch-002/feed-preview.png`.
+PDF: `productions/batch-002/Flli_Pozzi-batch-002.pdf` (21 pagine: per ogni contenuto la grafica, poi 2 proposte di copy, prima inglese poi italiano). Sorgente generato da `build_presentation.py`. Testi delle didascalie anche in `productions/batch-002/copy.md`, pronti da copiare. Anteprima del feed: `productions/batch-002/feed-preview.png`.
 Stato: tutti in attesa di approvazione, nessuno pubblicato.
 
 Revisione 16 dicembre 2026, su indicazione del cliente:
