@@ -22,8 +22,8 @@ Solo grafiche, testi italiano + inglese, nessuna numerazione ufficiale. 3 singol
 
 | Ordine suggerito | Contenuto | Formato | Cartella |
 |---|---|---|---|
-| 1 | Acciaio — Reggia e sigillo | Singolo | `productions/batch-002/01-acciaio/` |
-| 2 | Reggiatura: il nostro mestiere (glossario) | Carosello, 6 slide | `productions/batch-002/02-glossario/` |
+| 1 | Acciaio — Reggiatura: il nostro mestiere | Singolo | `productions/batch-002/01-acciaio/` |
+| 2 | Glossario: 07 termini della reggiatura | Carosello, 6 slide | `productions/batch-002/02-glossario/` |
 | 3 | Dove lavorano i nostri tendireggia | Carosello, 5 slide | `productions/batch-002/04-settori/` |
 | 4 | Ci chiedete: tendireggia manuale | Singolo | `productions/batch-002/05-domanda/` |
 | 5 | In fiera | Carosello, 5 slide | `productions/batch-002/06-fiere/` |
@@ -44,7 +44,8 @@ Revisione 16 dicembre 2026, su indicazione del cliente:
 - 08 carrelli: copertina con "PP, PET e acciaio"; FP 15 dischi forati per tre misure; FP 93 carrello per poliestere; GM 15 Ø 395/405 mm.
 
 Revisione 18 dicembre 2026:
-- 02 glossario: copertina "Reggiatura: il nostro mestiere"; slide 3 solo Overlap (sigillo lucido o zincato per reggia in acciaio); slide 4 tendireggia manuale, pneumatico o a batteria e saldatura a vibrazione senza sigillo.
+- 01 acciaio: titolo "Reggiatura: il nostro mestiere."
+- 02 glossario: copertina "07 termini della reggiatura"; slide 3 solo Overlap (sigillo lucido o zincato per reggia in acciaio); slide 4 tendireggia manuale, pneumatico o a batteria e saldatura a vibrazione senza sigillo.
 - 03 PET: post tolto.
 - 04 settori: tolta la slide "Distributori di imballaggio" (5 slide, 3 foto in copertina).
 - 06 fiere: slide 4 "Alcune delle nostre fiere".

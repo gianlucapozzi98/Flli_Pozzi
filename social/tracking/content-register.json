@@ -62,7 +62,7 @@
     {
       "id": "B002-acciaio",
       "official_number": null,
-      "title": "Acciaio — Reggia e sigillo. Il nostro mestiere.",
+      "title": "Acciaio — Reggiatura: il nostro mestiere.",
       "type": "single",
       "slides": 1,
       "batch": "batch-002",
@@ -71,12 +71,12 @@
       "publication_date": null,
       "suggested_order": 1,
       "category": "Brand / materiali",
-      "notes": "Foto del sito in B/N (barre con reggia e sigillo), segno FP rosso."
+      "notes": "Foto del sito in B/N (barre con reggia e sigillo), segno FP rosso. Rev. 18/12: titolo \"Reggiatura: il nostro mestiere.\" (EN \"Strapping: our trade\")."
     },
     {
       "id": "B002-glossario",
       "official_number": null,
-      "title": "Reggiatura: il nostro mestiere (glossario, 7 termini)",
+      "title": "Glossario: 07 termini della reggiatura",
       "type": "carousel",
       "slides": 6,
       "batch": "batch-002",
@@ -85,7 +85,7 @@
       "publication_date": null,
       "suggested_order": 2,
       "category": "Educativo",
-      "notes": "Rev. 18/12: copertina \"Reggiatura: il nostro mestiere\"; tolto \"Bulinato\"; Overlap = sigillo lucido o zincato per reggia in acciaio (con disegno); Tendireggia manuale, pneumatico o a batteria; Saldatura a vibrazione = sistema delle reggiatrici a batteria, senza sigillo. Linea di testata continua."
+      "notes": "Rev. 18/12: copertina \"07 termini della reggiatura\" (il titolo \"Reggiatura: il nostro mestiere\" va sul post Acciaio); tolto \"Bulinato\"; Overlap = sigillo lucido o zincato per reggia in acciaio (con disegno); Tendireggia manuale, pneumatico o a batteria; Saldatura a vibrazione = sistema delle reggiatrici a batteria, senza sigillo. Linea di testata continua."
     },
     {
       "id": "B002-pet",
