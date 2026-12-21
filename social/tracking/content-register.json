@@ -39,11 +39,12 @@
       "slides": 1,
       "batch": "batch-001",
       "production_date": "2026-12-13",
-      "status": "In attesa di approvazione",
+      "status": "Approvato · programmato su Instagram (non ancora pubblicato)",
       "publication_date": null,
       "suggested_order": 3,
       "category": "Stagionale / emozionale",
-      "notes": "Reggia rossa come nastro regalo, sigillo come fiocco. Da pubblicare prima del 25 dicembre."
+      "notes": "Reggia rossa come nastro regalo, sigillo come fiocco. Da pubblicare prima del 25 dicembre. 21/12/2026: approvato dal cliente e programmato su IG; data esatta e proposta di copy scelta non comunicate.",
+      "caption": "2 proposte (A/B) in productions/batch-001/natale/copy.md, EN poi IT"
     },
     {
       "id": "B001-80anni",
@@ -67,11 +68,11 @@
       "slides": 1,
       "batch": "batch-002",
       "production_date": "2026-12-15",
-      "status": "In attesa di approvazione",
+      "status": "Approvato · programmato su Instagram (non ancora pubblicato)",
       "publication_date": null,
       "suggested_order": 1,
       "category": "Brand / materiali",
-      "notes": "Foto del sito in B/N (barre con reggia e sigillo), segno FP rosso. Rev. 18/12: titolo \"Reggiatura: il nostro mestiere.\" (EN \"Strapping: our trade\").",
+      "notes": "Foto del sito in B/N (barre con reggia e sigillo), segno FP rosso. Rev. 18/12: titolo \"Reggiatura: il nostro mestiere.\" (EN \"Strapping: our trade\"). 21/12/2026: approvato dal cliente e programmato su IG; data esatta e proposta di copy scelta non comunicate.",
       "caption": "2 proposte (A/B) in productions/batch-002/copy.md, EN poi IT; da scegliere"
     },
     {
@@ -86,7 +87,7 @@
       "publication_date": null,
       "suggested_order": 2,
       "category": "Educativo",
-      "notes": "Rev. 18/12: copertina \"07 termini della reggiatura\" (il titolo \"Reggiatura: il nostro mestiere\" va sul post Acciaio); tolto \"Bulinato\"; Overlap = sigillo lucido o zincato per reggia in acciaio (con disegno); Tendireggia manuale, pneumatico o a batteria; Saldatura a vibrazione = sistema delle reggiatrici a batteria, senza sigillo. Linea di testata continua.",
+      "notes": "Rev. 18/12: copertina \"07 termini della reggiatura\" (il titolo \"Reggiatura: il nostro mestiere\" va sul post Acciaio); tolto \"Bulinato\"; Overlap = sigillo lucido o zincato per reggia in acciaio (con disegno); Tendireggia manuale, pneumatico o a batteria; Saldatura a vibrazione = sistema delle reggiatrici a batteria, senza sigillo. Linea di testata continua. 21/12/2026: proposto da pubblicare tra Natale e 01 Acciaio.",
       "caption": "2 proposte (A/B) in productions/batch-002/copy.md, EN poi IT; da scegliere"
     },
     {

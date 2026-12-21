@@ -71,3 +71,8 @@ fiere (Ipack-Ima 2025); sistema qualità ISO 9001; avvicinamento agli 80 anni ne
 - Magazzino: bobine di reggia PP/PET e scatole di sigilli (orizzontale e verticale)
 - Ritratti di titolari e tecnici (con il consenso scritto delle persone riconoscibili)
 - Esterno dello stabilimento al tramonto, insegna in evidenza
+
+### Aggiornamento 21/12/2026
+- **Approvati e programmati su Instagram** (non ancora pubblicati): B002 01 Acciaio, B001 Natale. Proposta di copy scelta e date non comunicate.
+- Copy del post di Natale (2 proposte) in `productions/batch-001/natale/copy.md`.
+- Proposto da caricare in mezzo: B002 02 Glossario (carosello, 6 slide), in attesa di approvazione.
