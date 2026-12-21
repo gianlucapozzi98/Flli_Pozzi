@@ -76,3 +76,8 @@ fiere (Ipack-Ima 2025); sistema qualità ISO 9001; avvicinamento agli 80 anni ne
 - **Approvati e programmati su Instagram** (non ancora pubblicati): B002 01 Acciaio, B001 Natale. Proposta di copy scelta e date non comunicate.
 - Copy del post di Natale (2 proposte) in `productions/batch-001/natale/copy.md`.
 - Proposto da caricare in mezzo: B002 02 Glossario (carosello, 6 slide), in attesa di approvazione.
+
+### Immagine profilo Instagram, 80° (21/12/2026)
+- `productions/profilo-80/`: due proposte 1080×1080 (`profilo-a.png` marchio FTP con sigillo 80° sovrapposto in basso a destra; `profilo-b.png` marchio FTP e corona 80° affiancati, entrambi interi). Il file `-cerchio.png` mostra il ritaglio circolare di IG.
+- Loghi forniti dal cliente: marchio FTP tricolore (`assets/images/fp-mark-tricolore.png`, logo completo `logo-fratelli-pozzi-tricolore.png`) e corona 80° dal PDF ufficiale (`corona-80-ufficiale.png`). Loghi non modificati, solo ritagliati e scalati.
+- Export: `node social/tools/render-profile.js <file.html>`. Stato: in attesa di approvazione.
