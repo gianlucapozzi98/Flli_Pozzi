@@ -78,8 +78,10 @@ fiere (Ipack-Ima 2025); sistema qualità ISO 9001; avvicinamento agli 80 anni ne
 - Proposto da caricare in mezzo: B002 02 Glossario (carosello, 6 slide), in attesa di approvazione.
 
 ### Immagine profilo Instagram, 80° (21/12/2026)
-- `productions/profilo-80/profilo.png` (1080×1080), con sorgente `profilo.html`. Il file `profilo-cerchio.png` mostra il ritaglio circolare di IG.
-- Composizione unica: il marchio FTP tricolore originale (non modificato) sta al centro, dentro le foglie e il nastro della corona 80°; in basso c'è l'80 in rosso, in Barlow Condensed.
-- Le foglie e il nastro sono i tracciati vettoriali del PDF ufficiale "F.lli Pozzi - Logo 80esimo" (`assets/images/corona-80-foglie.svg`, nastro incluso nell'HTML). Rispetto al PDF sono stati tolti l'80, gli anni e la scritta ANNIVERSARY. Sono state tolte anche due foglie interne in basso, per far spazio all'80. La coda destra del nastro è stata avvicinata al quadrato.
-- Le due proposte precedenti, A e B (loghi affiancati o sovrapposti), sono state scartate dal cliente: voleva un segno unico.
+- `productions/profilo-80/`: due versioni 1080×1080. I sorgenti sono `profilo.html` e `profilo-scuro.html`; i file `-cerchio.png` mostrano il ritaglio circolare di IG.
+  - `profilo.png`, fondo bianco: la T bianca ha un filo scuro sottile, altrimenti sparirebbe.
+  - `profilo-scuro.png`, fondo nero: le foglie sono bianche e i colori delle lettere restano come nel marchio originale.
+- Composizione unica: al centro le lettere FTP tricolore del marchio originale, senza il quadrato nero (su richiesta del cliente). Attorno le foglie della corona 80° e le due code del nastro rosso; in basso l'80 in rosso, in Barlow Condensed.
+- Le lettere sono ritagliate dal logo fornito dal cliente (`assets/images/ftp-lettere-tricolore.png`; il contorno della T è in `ftp-t-contorno.png`). Foglie e nastro sono i tracciati del PDF ufficiale "F.lli Pozzi - Logo 80esimo" (`assets/images/corona-80-foglie.svg`). Rispetto al PDF sono stati tolti l'80, gli anni, la fascia centrale con ANNIVERSARY e due foglie interne in basso.
+- Storico: le proposte A e B (loghi affiancati o sovrapposti) sono state scartate perché il cliente voleva un segno unico; anche la versione con il quadrato nero è stata superata.
 - Export: `node social/tools/render-profile.js <file.html>`. Stato: in attesa di approvazione.
