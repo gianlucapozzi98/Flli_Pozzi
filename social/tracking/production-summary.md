@@ -78,6 +78,8 @@ fiere (Ipack-Ima 2025); sistema qualità ISO 9001; avvicinamento agli 80 anni ne
 - Proposto da caricare in mezzo: B002 02 Glossario (carosello, 6 slide), in attesa di approvazione.
 
 ### Immagine profilo Instagram, 80° (21/12/2026)
-- `productions/profilo-80/`: due proposte 1080×1080 (`profilo-a.png` marchio FTP con sigillo 80° sovrapposto in basso a destra; `profilo-b.png` marchio FTP e corona 80° affiancati, entrambi interi). Il file `-cerchio.png` mostra il ritaglio circolare di IG.
-- Loghi forniti dal cliente: marchio FTP tricolore (`assets/images/fp-mark-tricolore.png`, logo completo `logo-fratelli-pozzi-tricolore.png`) e corona 80° dal PDF ufficiale (`corona-80-ufficiale.png`). Loghi non modificati, solo ritagliati e scalati.
+- `productions/profilo-80/profilo.png` (1080×1080), con sorgente `profilo.html`. Il file `profilo-cerchio.png` mostra il ritaglio circolare di IG.
+- Composizione unica: il marchio FTP tricolore originale (non modificato) sta al centro, dentro le foglie e il nastro della corona 80°; in basso c'è l'80 in rosso, in Barlow Condensed.
+- Le foglie e il nastro sono i tracciati vettoriali del PDF ufficiale "F.lli Pozzi - Logo 80esimo" (`assets/images/corona-80-foglie.svg`, nastro incluso nell'HTML). Rispetto al PDF sono stati tolti l'80, gli anni e la scritta ANNIVERSARY. Sono state tolte anche due foglie interne in basso, per far spazio all'80. La coda destra del nastro è stata avvicinata al quadrato.
+- Le due proposte precedenti, A e B (loghi affiancati o sovrapposti), sono state scartate dal cliente: voleva un segno unico.
 - Export: `node social/tools/render-profile.js <file.html>`. Stato: in attesa di approvazione.
